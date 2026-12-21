@@ -24,8 +24,16 @@ Approved brief and script; target medium and aspect ratio; supplied visual refer
 7. Check that the visual direction supports the script and can be applied consistently across scenes.
 8. If the user's visual intent is unclear, do not lock a style by assumption. Use [Creative Discovery](../../planning/creative-discovery/SKILL.md) for broader exploration, or ask one focused question about the unresolved visual choice. Offer two or three concrete visual approaches only when comparison will help.
 
+## User collaboration
+
+- Follow the [Human-Centered Creative Collaboration standard](../../../docs/human-centered-creative-collaboration.md).
+- Explain visual choices through their visible effect: mood, clarity, realism, energy, or audience attention.
+- Do not assume the user understands terms such as composition, color grading, lens language, or aspect ratio; explain them briefly when needed.
+- When presenting visual directions, use concrete descriptions or examples rather than a list of technical adjectives.
+- Distinguish the user's approved visual choices from proposals that still need confirmation.
+
 ## Output
-Return a compact Visual Bible: style statement, palette, lighting, composition/camera rules, subject and environment details, continuity rules, exclusions, and unresolved approvals.
+Return a compact Visual Bible for production. When presenting it to the user, lead with a plain-language description of the visual experience, then include the technical rules needed by the production team. Identify which choices are approved and which remain proposals.
 
 ## Execution rules
 - Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
