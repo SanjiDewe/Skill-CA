@@ -23,6 +23,13 @@ Use this checklist during the final review of a skill.
 - [ ] Tool requirements and permission boundaries are clear.
 - [ ] Instructions do not assume unavailable provider capabilities.
 
+## Creative discovery sessions
+- [ ] The agent asks one main question per turn and adapts to the user's answers.
+- [ ] Suggestions are distinct, relevant, and presented as optional directions.
+- [ ] The user can combine, reject, or revise every proposed direction.
+- [ ] Confirmed decisions are separated from proposals and open questions.
+- [ ] The session stops when the direction is clear; it does not force a fixed questionnaire.
+
 ## Output and safety
 - [ ] Default output is concise and contains no unnecessary commentary.
 - [ ] User constraints and approved source material are preserved.
