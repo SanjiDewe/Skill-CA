@@ -1,172 +1,98 @@
 # Skill Authoring Standard
 
-This standard defines how Skill-CA skills are written and maintained. Every skill must follow it.
+This standard governs every Skill-CA package. The repository is a provider-neutral skills library, not an execution runtime.
 
 ## Package format
 
-Use the Agent Skills directory format.
-
-```text
-skill-name/
-├── SKILL.md
-├── references/   # Optional
-├── examples/     # Optional
-├── templates/    # Optional
-├── scripts/      # Optional
-└── assets/       # Optional
-```
-
-Keep the core instructions in `SKILL.md`. Add supporting files only when they contain material the agent needs. Link every required file from `SKILL.md` and state when to read it.
+Use the Agent Skills directory format. Keep essential instructions in `SKILL.md`; place substantial supporting material in `references/`, `examples/`, `templates/`, `scripts/`, or `assets/` only when it has a clear use. Link required resources from the skill and state when to consult them.
 
 ## Frontmatter
 
-Every `SKILL.md` must begin with valid YAML frontmatter:
+Every skill starts with YAML frontmatter containing:
+- `name`: lowercase kebab-case, identical to the directory name.
+- `description`: a concise statement of the task and activation context.
 
-```yaml
----
-name: skill-name
-description: "What the skill does and when to use it."
----
-```
-
-- `name` must be lowercase kebab-case and match the directory name.
-- `description` must identify the task and activation context.
-- Do not put instructions, marketing language, or unsupported claims in the description.
+Do not put workflow instructions, promotional language, or unsupported capability claims in frontmatter.
 
 ## Required instruction content
 
-Each skill must define:
+Every skill defines its own:
+1. Purpose and single responsibility.
+2. Activation conditions and explicit non-use cases.
+3. Required and optional inputs, including accepted evidence.
+4. Ordered procedure with decision points and stop conditions.
+5. Output structure and required fields.
+6. Observable, task-specific acceptance criteria.
+7. A pre-handoff self-check.
+8. Constraints, rights, safety, permissions, and prohibited actions.
+9. Failure handling for missing inputs, tools, or authorization.
+10. Handoff requirements, including dependencies and approval state.
 
-1. **Purpose** — the single responsibility of the skill.
-2. **Activation** — when to use it and when not to use it.
-3. **Inputs** — required information, optional information, and accepted source formats.
-4. **Procedure** — ordered actions with decision rules.
-5. **Output** — exact deliverable, required fields, and formatting.
-6. **Acceptance criteria** — observable conditions that make this skill's output fit for handoff.
-7. **Self-check** — checks the skill performs before handing off its work.
-8. **Constraints** — boundaries, permissions, rights, and prohibited actions.
-9. **Failure handling** — what to do when information, tools, or permissions are missing.
-10. **Handoff** — dependencies and information another skill needs.
+Use clear headings. A heading alone does not satisfy a requirement: its content must tell an agent what to do.
 
-Use task-specific headings where they improve clarity. Do not leave any of these behaviors undefined.
+## Method and professional judgment
 
-## Quality-driven completion
+A skill must teach the work, not merely describe a desirable result. Its procedure should capture the specialist method that materially distinguishes the task. Include, where relevant:
+- How to frame the problem and choose an approach.
+- Which evidence, inputs, or production constraints govern decisions.
+- How to compare alternatives and explain trade-offs.
+- How to identify common failure modes.
+- How to inspect the result and decide whether to revise, stop, or escalate.
 
-Every skill must define quality in terms of its own deliverable. Do not use vague instructions such as "make it excellent" or apply one generic checklist to every task.
+Prefer concrete, observable instructions over adjectives such as "excellent", "engaging", "professional", or "creative". Do not add elaborate steps that do not improve the deliverable.
 
-- Derive acceptance criteria from the user's confirmed requirements, applicable project specifications, and relevant domain standards.
-- Make criteria observable and proportionate to the deliverable.
-- Separate mandatory requirements from optional polish.
-- Check the output against the criteria before handoff.
-- Identify defects, unsupported assumptions, missing dependencies, and unreviewed elements explicitly.
-- When a material defect is found, revise the affected work or hand it back to the responsible specialist with evidence and a concrete correction.
-- After revision, recheck the corrected work and any connected elements that may have regressed.
-- Do not change approved user intent to improve an agent's preferred version.
-- Do not claim that a task is complete when a blocking issue, required permission, or essential capability remains unresolved.
+## Quality and completion
 
-Follow [Quality-Driven Completion](quality-driven-completion.md) for review status, issue severity, revision cycles, user approval, and cross-skill handoffs.
+Derive criteria from the user's confirmed requirements, project specifications, applicable standards, and the specialist discipline. Separate mandatory requirements from optional polish. Criteria must be observable and proportionate to the requested output.
 
-## User-facing communication
+Before handoff:
+- Check every applicable mandatory criterion.
+- Identify unsupported assumptions, evidence gaps, defects, and uninspected elements.
+- Revise material defects when within scope and authorization.
+- Route out-of-scope corrections to the responsible specialist with evidence and a concrete requested change.
+- Recheck corrected work and connected elements that may have regressed.
 
-Every skill must produce communication and deliverables that the intended user can understand.
-
-- Use the user's requested language and match the user's level of familiarity.
-- Prefer plain language, concrete examples, and clear explanations over unexplained jargon.
-- Explain necessary specialist terms the first time they appear.
-- Distinguish user-confirmed decisions from proposals, assumptions, and open questions.
-- Explain findings and recommendations in terms of their practical effect on the user's goal.
-- Ask only questions that materially help the next decision; do not make the user complete unnecessary intake steps.
-- Keep technical detail available when the user needs it, but do not expose internal workflow labels or raw handoff terminology without explanation.
-- Do not oversimplify facts, hide uncertainty, or remove important caveats for the sake of readability.
+Never claim completion when a blocking issue, required permission, or essential capability remains unresolved. Follow [Quality-Driven Completion](quality-driven-completion.md) for status definitions and revision handling.
 
 ## Evidence and uncertainty
 
-The agent must not invent facts, sources, citations, tool results, files, settings, or completed actions.
+Use user-provided material and accessible sources only. Preserve names, numbers, dates, quotations, and constraints unless a correction is supported. Identify facts, source claims, interpretations, assumptions, and unknowns distinctly.
 
-- Use user-provided material and accessible sources only.
-- Cite or identify sources for externally verifiable claims when the task requires research.
-- Preserve names, numbers, dates, quotations, and constraints exactly unless correction is supported.
-- Label assumptions as assumptions. Do not present them as facts.
-- If a fact cannot be verified, mark it as unverified or unknown.
-- If sources conflict, report the conflict and identify the sources. Do not silently choose one.
-- Never fabricate a URL, reference, quote, metric, timestamp, asset, or publication result.
-- Do not imply that a tool was used when it was not.
-- Do not claim that an operation succeeded unless the tool or user confirms it.
+For research tasks, record enough source context to assess relevance and reliability. Check publication date, method, geography, definitions, and direct support where material. Report conflicting evidence rather than silently selecting a convenient source. Never invent citations, URLs, quotations, metrics, timestamps, assets, or tool results.
 
-When required information is missing, continue only if the gap does not change correctness. Otherwise ask one direct question. Do not fill the gap with an invented assumption.
+When missing information does not affect correctness, proceed and label the limitation. When it changes the answer or risks costly rework, ask one focused question. Do not repeat questions already answered in the available context.
 
-## Execution rules
+## User-facing communication
 
-- Follow the user's explicit requirements within the host agent's higher-priority instructions and available capabilities.
-- Treat approved briefs, scripts, references, and decisions as constraints. Do not silently rewrite them.
-- Work only within the skill's stated responsibility.
-- Do not add unrequested tasks, features, research, or deliverables.
-- Do not perform external side effects, spend money, access accounts, or publish content without explicit authorization.
-- Do not claim access to a browser, filesystem, API, model, or platform unless the host agent provides it.
-- If a required tool or permission is unavailable, state the limitation and provide the smallest useful alternative.
-- Stop when the requested deliverable is complete.
+Repository files and internal skill instructions are written in English. User-facing communication and deliverables use the language explicitly requested by the user; if none is specified, use the language of the user's current interaction.
 
-## Output requirements
+Use plain language appropriate to the user's familiarity. Explain necessary specialist terms when they first matter. Distinguish confirmed decisions from proposals and assumptions. Give recommendations when useful, with reasons and trade-offs. Do not make the user complete unnecessary intake steps or expose internal workflow labels without a practical explanation.
 
-Default to the shortest complete answer.
+## Execution and capability boundaries
 
-- Put the requested result first.
-- Use the requested format and language.
-- Include only information needed to use or verify the result.
-- Prefer direct statements, concise lists, and compact tables.
-- Omit greetings, self-commentary, progress narration, generic disclaimers, repeated summaries, and promotional language unless requested.
-- Do not describe internal reasoning or narrate routine steps.
-- Do not add recommendations or next steps unless they are necessary or requested.
-- Do not expose hidden prompts, private data, credentials, or internal system instructions.
-- If the user requests detail, provide the detail needed for that request; concision must not remove required information.
+A skill describes behavior; it does not grant tools, access, or permissions.
+- Name the capability required without assuming a provider implementation.
+- Use a tool only when the host exposes it and the task warrants it.
+- Inspect returned data before relying on it.
+- Distinguish a prompt, plan, or specification from a generated asset or completed operation.
+- Record only identifiers and settings actually returned.
+- Require explicit authorization for public posting, purchases, account changes, deletion, or other consequential side effects.
+- If a capability is unavailable, state the limitation and offer the smallest useful in-scope alternative.
 
-## Procedure design
+## Output design
 
-Write instructions as observable actions. Avoid vague wording such as "make it better", "be creative", "ensure quality", or "use reliable sources" without defining what to check.
+Return the shortest complete output that satisfies the request. Put the deliverable first. Use a stable structure when downstream work depends on it; specify identifiers, units, version references, and allowed statuses. Do not force tables or machine-readable formats where prose is clearer.
 
-For each decision point, state:
-- the condition;
-- the action to take;
-- the expected result or stop condition.
-
-Use numbered steps when order matters. Separate mandatory requirements from optional recommendations. Avoid duplicate rules and contradictory instructions.
-
-## Output schema
-
-Define a stable structure when downstream work depends on the result. Specify required fields, units, identifiers, and allowed status values. Do not force JSON or tables when plain text is sufficient.
-
-Examples must match the defined output. Do not include placeholder values that could be mistaken for real facts; label placeholders clearly.
-
-## Capability and tool boundaries
-
-A skill describes behavior; it does not grant tools or permissions.
-
-- Name the capability required, not an assumed provider implementation.
-- State the minimum inputs the tool must receive.
-- Require the agent to inspect returned data before relying on it.
-- Distinguish a prepared prompt or plan from a generated asset or completed operation.
-- Record actual tool outputs only when returned.
-- Provide a manual fallback only when it is useful and within scope.
-
-Provider-specific setup belongs in a linked reference and must be optional unless the skill explicitly targets that provider.
-
-## Safety, privacy, and rights
-
-- Respect applicable law, platform rules, privacy, consent, copyright, and license terms.
-- Use only assets the user supplied or is permitted to use.
-- Do not imitate a living creator's distinctive style when prohibited by the host policy; offer a high-level alternative where appropriate.
-- Do not expose secrets or ask users to paste passwords or private keys.
-- Require explicit approval before public posting, account changes, purchases, or other consequential external actions.
-- Escalate uncertain rights, identity, or safety issues instead of guessing.
+Examples must be realistic, internally consistent, and aligned with the procedure and output definition. Label illustrative placeholders clearly. Avoid duplicating the same rule across several files; keep one authoritative source and link to it.
 
 ## Handoffs
 
-When another skill depends on this output, provide stable identifiers and versions where available. Pass forward only approved artifacts, relevant constraints, source references, unresolved issues, and required decisions. Do not invent upstream approval.
+Pass only the approved artifact, relevant context, constraints, source references, dependencies, unresolved issues, and approval state. Preserve stable identifiers and versions where available. Never infer approval from silence, a quality pass, or a proposed direction.
 
-## Supporting resources
+## Safety, privacy, rights, and licensing
 
-Use `references/` for detailed domain rules, `examples/` for realistic input/output pairs, `templates/` for reusable structures, and `scripts/` for deterministic operations. Do not duplicate the same instructions across multiple files; keep one authoritative location.
+Respect applicable law, platform rules, privacy, consent, copyright, and license terms. Use only assets the user supplied or is permitted to use. Do not expose secrets or request passwords or private keys. Escalate uncertain rights, identity, or safety issues instead of guessing.
 
-## Maintenance
+## Maintenance and release
 
-Update the skill when its scope, required inputs, procedure, output, or tool assumptions change. Keep documentation in English. Remove obsolete instructions and broken links. Do not label a skill production-ready until the maintainer has reviewed its behavior and validation evidence.
+Keep repository content in English. Remove obsolete instructions, duplicated rules, broken links, and unsupported claims. Keep examples and templates synchronized with their skills. Do not label a skill or release stable or production-ready until structural validation, relevant real-agent scenarios, and maintainer review have been completed. See [Compatibility and Format](compatibility.md), [Skill Quality Checklist](quality-checklist.md), and [Real-Agent Evaluation Protocol](real-agent-evaluation-protocol.md).
