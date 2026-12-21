@@ -43,6 +43,15 @@ Return an edit decision list or timeline specification. If editing is executed, 
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Never invent file paths, export success, or media properties. Distinguish editing instructions from an edited video.
 
+## Acceptance criteria
+- The edit plan uses verified assets and approved scene/shot identifiers.
+- Timeline order, sync, pacing, subtitles, transitions, and delivery requirements are addressed as applicable.
+- Missing, substituted, or omitted assets are recorded rather than concealed.
+- Any claimed export or edit is backed by an actual tool result and verified output.
+
+## Self-check
+Reconcile the timeline with the asset manifest, inspect sync and continuity, verify subtitle text and export settings where available, and confirm that output files exist before reporting completion. Otherwise label the result as an edit decision list or plan.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
