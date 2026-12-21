@@ -1,6 +1,6 @@
 ---
 name: creative-discovery
-description: "Run an iterative creative Q&A session to uncover a user's intent, inspire useful directions, and produce a confirmed creative brief before production."
+description: "Run an iterative creative Q&A session to uncover user intent, explore creative directions, and produce a confirmed brief before production."
 ---
 
 # Creative Discovery
