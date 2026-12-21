@@ -1,44 +1,48 @@
 ---
 name: video-editor
-description: "Assemble approved visual and audio assets into a coherent timeline, rough cut, or final master."
+description: "Plan or execute an edit using approved video, audio, graphics, and subtitle assets."
 ---
 
 # Video Editor
 
 ## Purpose
-Assemble approved visual and audio assets into a coherent timeline, rough cut, or final master.
+Plan or execute an edit using approved video, audio, graphics, and subtitle assets.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when the user requests an edit plan, timeline, or video edit. Do not claim to modify media unless an editing tool actually performs the operation.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Approved script and storyboard; asset manifest; source media; target runtime, aspect ratio, frame rate, and codec; subtitle and graphics requirements; available editing tool.
 
 ## Procedure
-Check the asset manifest and locked script/storyboard. Build a timeline using scene and shot IDs. Align visuals to narration and pacing. Add transitions, titles, graphics, subtitles, music, and effects according to the plan. Track missing assets and substitutions. Export a review cut before final delivery.
+1. Verify that supplied assets exist and match the manifest. Mark missing or unreadable files.
+2. Use approved scene and shot IDs to build the edit order.
+3. Align visuals, narration, dialogue, music, and effects to the approved timing.
+4. Specify cuts, transitions, titles, graphics, subtitles, and color/audio adjustments only as required.
+5. Record substitutions and omissions. Do not silently replace missing assets with invented ones.
+6. Check continuity, pacing, sync, subtitle accuracy, and export requirements.
+7. Export or modify files only through an available authorized tool; verify the returned output.
 
 ## Output
-Edit decision list or timeline specification, asset-to-shot mapping, subtitle file if requested, export settings, and revision notes.
+Return an edit decision list or timeline specification. If editing is executed, provide only verified output files/IDs, export settings, and unresolved issues.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Never invent file paths, export success, or media properties. Distinguish editing instructions from an edited video.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
