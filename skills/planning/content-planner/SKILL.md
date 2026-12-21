@@ -52,6 +52,16 @@ Return a concise content plan with: objective, audience, platform/format, conten
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Preserve approved upstream decisions. Do not present recommendations as user-approved decisions.
 
+## Acceptance criteria
+- The plan follows the user's objective and the latest approved creative direction.
+- Audience, content promise, message, format, structure, deliverables, constraints, and success criteria are defined where material.
+- Recommendations are separated from confirmed decisions and include a practical rationale.
+- Dependencies, unknowns, and feasibility risks are visible.
+- The plan is actionable by the next production skill without pretending research or production has already occurred.
+
+## Self-check
+Trace each major planning choice to the brief or label it as a recommendation. Check scope, runtime/format fit, deliverable dependencies, and consistency with approved decisions. Remove unnecessary planning detail and identify only the open questions that could change the next stage.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 

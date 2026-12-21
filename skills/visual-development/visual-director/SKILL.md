@@ -52,6 +52,15 @@ Return a compact Visual Bible for production. When presenting it to the user, le
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not invent reference images, brands, historical details, or user approvals. Label visual proposals as provisional until confirmed. Use the Visual Bible template for multi-scene projects.
 
+## Acceptance criteria
+- Visual rules support the approved story, audience, medium, and aspect ratio.
+- Character, environment, wardrobe, and prop continuity rules are concrete enough to reuse.
+- Approved references are distinguished from proposals and missing references.
+- Constraints and likely generation or production risks are actionable rather than decorative.
+
+## Self-check
+Check that each visual rule has a production purpose, no proposed style or reference is mislabeled as approved, continuity invariants are explicit, and the direction does not introduce story facts or visual elements that conflict with the brief.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 

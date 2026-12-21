@@ -83,6 +83,16 @@ Do not report a pass for uninspected criteria. Do not use Ready for user review 
 - Do not modify the user's approved creative direction without approval.
 - Do not claim the work is complete or approved when unresolved blocking issues remain.
 
+## Acceptance criteria
+- The review basis, deliverable version, scope, and applicable criteria are explicit.
+- Findings cite observable evidence and identify impact, severity, and a concrete corrective action.
+- Uninspected criteria are marked Not reviewed or Blocked.
+- Corrections are routed to the responsible specialist and revisions are rechecked, including relevant regressions.
+- Ready for user review is never presented as user approval.
+
+## Self-check
+Verify that each finding points to the actual inspected material, severity is justified by impact, all prior findings have a current status, and the overall verdict does not overstate the inspection. Disclose missing assets, unavailable tools, and unresolved dependencies.
+
 ## Handoff
 
 Pass the QC report with source references, review status, brief version, constraints, unresolved issues, and required corrections. Identify the specialist skill responsible for each correction. The host agent may coordinate the revision cycle; this skill does not itself provide an orchestration runtime.

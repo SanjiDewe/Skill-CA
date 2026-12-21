@@ -43,6 +43,15 @@ Return the audio or a concise production sheet with segment IDs, script version,
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not infer a person's identity from a voice. Do not claim that audio was generated when only a prompt was prepared.
 
+## Acceptance criteria
+- Audio uses the approved script version, language, pronunciation, and authorized voice source.
+- Delivery, pacing, emotion, and pauses are described consistently and without conflicting directions.
+- Returned audio is checked for intelligibility, pronunciation, clipping, pacing, and segment joins.
+- Voice identity or rights are not inferred from unsupported information.
+
+## Self-check
+Compare generated segments with the approved script, check names and pronunciation notes, listen for technical defects and inconsistent joins, and record only actual output IDs and settings. If no audio tool is available, return a production specification rather than claiming generation.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 

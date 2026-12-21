@@ -43,6 +43,15 @@ Return a short ranked list with topic, evidence and dates, audience fit, saturat
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Never invent search volume, growth rates, engagement figures, or trend rankings. Do not call a topic “viral” without supporting metrics.
 
+## Acceptance criteria
+- Each proposed trend has dated, accessible evidence relevant to the stated geography, platform, and time window.
+- Independent signals and their limitations are described; a single mention is not treated as proof of a trend.
+- Sustained interest is distinguished from a temporary spike.
+- Each recommended angle adds editorial value and does not merely reproduce a source.
+
+## Self-check
+Recheck dates and relevance, confirm that every trend claim is supported by the cited evidence, remove unsupported rankings or metrics, and label weak or unavailable signals. If current evidence could not be accessed, do not present the result as current.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 

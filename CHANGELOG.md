@@ -2,11 +2,9 @@
 
 ## Unreleased
 
-- Added the Apache License 2.0 and copyright attribution to Sanji Dewe.
-- Rewrote the skill authoring standard to define evidence, uncertainty, tool boundaries, and concise output requirements.
-- Updated the existing skills with task-specific procedures and explicit failure handling.
-- Added Creative Discovery for adaptive user interviews, creative exploration, and confirmed briefs.
-- Added Creative Companion for ongoing, plain-language support across the content creation process.
-- Added a human-centered collaboration standard covering accessible communication, user guidance, feedback, and creative ownership.
-- Connected discovery to content planning, visual direction, and creative quality review.
-- Clarified compatibility and maintainer review requirements.
+- Added a real-agent evaluation protocol with baseline comparison, cross-host scenarios, scoring guidance, and critical failure conditions.
+- Strengthened repository validation for required skill sections, duplicate names, and broken local Markdown links.
+- Revised the authoring standard, quality checklist, and compatibility policy to distinguish package validity from observed agent behavior.
+- Added task-specific acceptance criteria and pre-handoff self-checks across all 19 skills.
+- Clarified that internal repository content remains English while user-facing output follows the user's requested or current language.
+- Kept Skill-CA provider-neutral and explicitly separate from any host agent's runtime or orchestration layer.

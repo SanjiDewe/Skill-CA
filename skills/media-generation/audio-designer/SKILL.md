@@ -43,6 +43,15 @@ Return an audio cue sheet with scene/timecode, cue type, purpose, duration, mix 
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not invent track titles, license terms, or source URLs. A cue plan is not a generated or licensed audio asset.
 
+## Acceptance criteria
+- Every cue is tied to an approved scene, timing, and narrative or emotional purpose.
+- Music, ambience, effects, silence, and transitions are distinguished.
+- Dialogue intelligibility and mix priority are considered.
+- Source, license, and rights gaps are visible; no asset is represented as cleared without evidence.
+
+## Self-check
+Check cue timing against scene order, look for masking or contradictory cues, verify that every named source and license is supported, and identify any rights or asset dependency that prevents use.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 

@@ -18,7 +18,7 @@ Each skill has one defined responsibility, explicit inputs, an ordered procedure
 - [Creative Companion](skills/collaboration/creative-companion/SKILL.md) — ongoing, plain-language guidance throughout the creative process.
 
 ### Planning
-- [Creative Discovery](skills/planning/creative-discovery/SKILL.md) — iterative creative Q&A to clarify intent and explore directions.
+- [Creative Discovery](skills/planning/creative-discovery/SKILL.md) — adaptive creative exploration and confirmed briefs.
 - [Content Planner](skills/planning/content-planner/SKILL.md)
 - [Audience Researcher](skills/planning/audience-researcher/SKILL.md)
 - [Trend Researcher](skills/planning/trend-researcher/SKILL.md)
@@ -60,20 +60,21 @@ Each skill has one defined responsibility, explicit inputs, an ordered procedure
 
 A skill does not grant access to external services, accounts, files, or paid models. Those capabilities must be available through the host agent.
 
-## Standards
+## Standards and evaluation
 
 - [Human-Centered Creative Collaboration](docs/human-centered-creative-collaboration.md)
 - [Skill Authoring Standard](docs/skill-authoring-standard.md)
 - [Quality-Driven Completion](docs/quality-driven-completion.md)
 - [Compatibility](docs/compatibility.md)
 - [Quality Checklist](docs/quality-checklist.md)
+- [Real-Agent Evaluation Protocol](docs/real-agent-evaluation-protocol.md)\n- [Real-Agent Test Record](docs/real-agent-test-record-template.md)
 - [Contributing](CONTRIBUTING.md)
 
-All repository documentation and skill instructions are maintained in English. Contributions require review and approval by the repository maintainer before merging.
+All repository documentation and skill instructions are maintained in English. User-facing language is determined by the user's request or current interaction. Contributions require maintainer review before merging.
 
 ## Status
 
-The library is under development. Inclusion in the catalog is not a claim that a skill has been fully validated or is production-ready.
+The library is under development. Structural validation does not establish behavioral quality. A host is described as tested only when the relevant scenarios and evidence have been recorded. See the [real-agent evaluation protocol](docs/real-agent-evaluation-protocol.md).
 
 ## License
 

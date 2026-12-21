@@ -43,6 +43,15 @@ Return a claim ledger with claim, status, evidence, source title/link/date, conf
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - A source mentioning a topic does not automatically support the claim. Never fabricate citations, quotations, page numbers, or source details. Use the linked claim-ledger template when a file is needed.
 
+## Acceptance criteria
+- Each checked statement preserves the original claim and receives one defined status.
+- Evidence directly supports or contradicts the precise wording, scope, date, and units of the claim.
+- Material claims use primary sources or explain why secondary sources were necessary.
+- Corrections are minimal, accurate, and do not change the author's intended meaning.
+
+## Self-check
+Confirm that every citation resolves, each source actually supports the associated claim, dates and context are relevant, and uncertainty or disagreement is visible. Do not mark a claim Supported solely because a source mentions the same subject.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
