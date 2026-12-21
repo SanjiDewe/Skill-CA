@@ -66,6 +66,19 @@ Every skill must define quality in terms of its own deliverable. Do not use vagu
 
 Follow [Quality-Driven Completion](quality-driven-completion.md) for review status, issue severity, revision cycles, user approval, and cross-skill handoffs.
 
+## User-facing communication
+
+Every skill must produce communication and deliverables that the intended user can understand.
+
+- Use the user's requested language and match the user's level of familiarity.
+- Prefer plain language, concrete examples, and clear explanations over unexplained jargon.
+- Explain necessary specialist terms the first time they appear.
+- Distinguish user-confirmed decisions from proposals, assumptions, and open questions.
+- Explain findings and recommendations in terms of their practical effect on the user's goal.
+- Ask only questions that materially help the next decision; do not make the user complete unnecessary intake steps.
+- Keep technical detail available when the user needs it, but do not expose internal workflow labels or raw handoff terminology without explanation.
+- Do not oversimplify facts, hide uncertainty, or remove important caveats for the sake of readability.
+
 ## Evidence and uncertainty
 
 The agent must not invent facts, sources, citations, tool results, files, settings, or completed actions.
