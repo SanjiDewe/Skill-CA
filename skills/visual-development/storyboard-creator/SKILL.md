@@ -43,6 +43,15 @@ Return a numbered storyboard or table with scene ID, script coverage, visual act
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not add scenes that change the story or imply unapproved events. Use the storyboard template for multi-scene handoffs.
 
+## Acceptance criteria
+- Every approved script beat is mapped to one or more stable scene IDs without changing narrative order.
+- Scene actions are visually filmable or generatable and include enough information for the next production stage.
+- Scene durations reconcile with the target runtime within the stated estimate or disclose the variance.
+- Continuity dependencies, missing references, and production risks are visible.
+
+## Self-check
+Trace the storyboard from the first to last script passage, check for omitted or duplicated beats, add scene-duration totals, and verify that no unapproved event or story change has been introduced.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
