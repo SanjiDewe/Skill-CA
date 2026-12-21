@@ -1,44 +1,48 @@
 ---
 name: thumbnail-designer
-description: "Create platform-aware thumbnail concepts, compositions, text hierarchy, and image-generation briefs."
+description: "Create truthful, platform-aware thumbnail concepts and production briefs."
 ---
 
 # Thumbnail Designer
 
 ## Purpose
-Create platform-aware thumbnail concepts, compositions, text hierarchy, and image-generation briefs.
+Create truthful, platform-aware thumbnail concepts and production briefs.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when a video or content package needs a thumbnail concept, layout, or image-generation prompt.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Final content topic and promise; target platform and audience; brand rules; available subject images or assets; dimensions and safe-area requirements.
 
 ## Procedure
-Confirm platform, audience, content promise, and brand constraints. Create distinct concepts with one focal point, readable hierarchy, contrast, and truthful representation. Specify crop-safe layout, text, subject placement, palette, and dimensions. Check legibility at small sizes.
+1. Identify the single message the thumbnail must communicate.
+2. Use only subjects and claims supported by the actual content.
+3. Develop distinct concepts only when the user requests alternatives.
+4. Specify focal subject, composition, text hierarchy, contrast, crop-safe placement, palette, and asset needs.
+5. Keep text short and legible at small display sizes.
+6. Check that visual emphasis does not misrepresent the content.
+7. State platform dimensions only when verified or supplied.
 
 ## Output
-Thumbnail brief with concept rationale, composition, text, palette, asset references, dimensions, and review checklist.
+Return the requested concept or concepts with layout, focal point, exact thumbnail text, asset requirements, and verified dimensions where available.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Do not invent platform specifications, endorsements, results, or visual evidence. Avoid clutter and unnecessary rationale.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
