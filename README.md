@@ -1,6 +1,6 @@
 # Skill-CA
 
-> **A curated, open-source library of production-grade AI skills for content creation.**
+> **A curated library of production-grade AI skills for content creation, designed for open-source distribution.**
 
 Skill-CA provides modular skills that help AI agents plan, research, write, design, generate, edit, review, and prepare content for publication. It is a **skills-only project**: the repository distributes skill instructions and supporting resources, not an application runtime, hosted service, or deployment platform.
 
