@@ -93,7 +93,15 @@ def main():
             for match in re.finditer(r"^#{2,3}\s+(.+?)\s*$", content, re.MULTILINE)
         }
         for label, aliases in REQUIRED_SECTIONS.items():
-            if not any(alias in headings for alias in aliases):
+            normalized_aliases = [
+                re.sub(r"[^a-z0-9 ]", "", alias.lower()).strip()
+                for alias in aliases
+            ]
+            if not any(
+                alias in heading
+                for alias in normalized_aliases
+                for heading in headings
+            ):
                 errors.append(f"{relative}: missing required section: {label}")
 
         check_local_links(content, skill_file, errors)
