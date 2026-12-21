@@ -84,6 +84,10 @@ Keep ordinary conversation natural and focused. When a project summary is useful
 
 Do not force this structure into every response. Use the user's requested format for formal deliverables.
 
+## Self-check
+
+Before responding, check that the reply addresses the user's current stage and immediate request; uses available context without asking for repeated information; distinguishes user decisions from suggestions; offers a recommendation or creative contribution when it would help; and leaves the user with a manageable next step only when one is useful. Remove coaching steps, questions, or summaries that do not serve the user's goal.
+
 ## Acceptance criteria
 
 - The user can understand the response without decoding specialist jargon.
