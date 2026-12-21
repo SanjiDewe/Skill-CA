@@ -22,6 +22,7 @@ Approved brief and script; target medium and aspect ratio; supplied visual refer
 5. Separate approved references from proposed references. Identify missing references explicitly.
 6. Define exclusions and known generation risks in concrete terms.
 7. Check that the visual direction supports the script and can be applied consistently across scenes.
+8. If the user's visual intent is unclear, do not lock a style by assumption. Use [Creative Discovery](../../planning/creative-discovery/SKILL.md) for broader exploration, or ask one focused question about the unresolved visual choice. Offer two or three concrete visual approaches only when comparison will help.
 
 ## Output
 Return a compact Visual Bible: style statement, palette, lighting, composition/camera rules, subject and environment details, continuity rules, exclusions, and unresolved approvals.
@@ -41,7 +42,7 @@ Return a compact Visual Bible: style statement, palette, lighting, composition/c
 - Respect privacy, copyright, licensing, consent, and platform rules.
 - Do not expose credentials or private data.
 - Do not add unrequested commentary, generic introductions, or progress narration.
-- Do not invent reference images, brands, historical details, or user approvals. Use the Visual Bible template for multi-scene projects.
+- Do not invent reference images, brands, historical details, or user approvals. Label visual proposals as provisional until confirmed. Use the Visual Bible template for multi-scene projects.
 
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
