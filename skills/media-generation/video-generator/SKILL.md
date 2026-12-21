@@ -43,6 +43,15 @@ For prompt-only work, return the shot prompt and required settings. For generati
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - The shot prompt structure is a planning aid, not a guarantee of model output. Never invent clip URLs, file paths, or generation status.
 
+## Acceptance criteria
+- Each prompt or clip maps to approved scene and shot requirements.
+- Subject identity, action, temporal progression, camera behavior, and start/end states are clear.
+- Tool parameters are limited to documented or exposed controls.
+- Returned clips are inspected for motion, continuity, duration, and brief alignment.
+
+## Self-check
+Check every returned clip against its shot specification, note temporal artifacts or continuity breaks, and verify duration and asset references from tool output. Distinguish a prompt, a failed attempt, and a generated clip.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
