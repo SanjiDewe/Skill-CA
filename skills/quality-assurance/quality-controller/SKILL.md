@@ -1,47 +1,48 @@
 ---
 name: quality-controller
-description: "Review scripts, assets, edits, and publishing packages against factual, creative, continuity, rights, accessibility, and technical requirements."
+description: "Review production materials against explicit factual, creative, continuity, rights, accessibility, and technical requirements."
 ---
 
 # Quality Controller
 
 ## Purpose
-Review scripts, assets, edits, and publishing packages against factual, creative, continuity, rights, accessibility, and technical requirements.
+Review production materials against explicit factual, creative, continuity, rights, accessibility, and technical requirements.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when the user requests a review or when a defined production gate requires quality assessment. Do not approve items that cannot be inspected.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Approved brief and requirements; scripts and source ledger; storyboard and Visual Bible; media assets; rights records; delivery specifications.
 
 ## Procedure
-Load the approved brief and relevant source artifacts. Build checks from explicit requirements. Review factual claims, script alignment, visual continuity, audio, subtitles, accessibility, rights/provenance, and export specs. Classify issues by severity and identify affected IDs/timecodes. Recommend targeted fixes and re-check revisions.
+1. Define the review scope and criteria from approved requirements.
+2. Inspect only materials actually supplied or accessible. Record unavailable items as Not reviewed.
+3. Check factual support, brief compliance, script/asset continuity, audio, subtitles, accessibility, rights, and technical specifications as relevant.
+4. For each issue, cite the affected claim, scene, shot, timecode, or file and describe observable evidence.
+5. Classify issues using the severity reference. Separate blocking defects from recommendations.
+6. Return a pass, fail, or needs-review status for each criterion.
+7. Recheck only the corrected items and preserve the review history.
 
 ## Output
-QC report with scope, checklist, pass/fail/needs-review results, severity, affected IDs, evidence, recommended action, and disposition.
+Return a concise QC report: scope, overall status, blocking issues, other findings, affected IDs/timecodes, evidence, and required action. Do not report a pass for uninspected criteria.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Do not treat subjective preference as a defect unless it conflicts with an approved requirement. Use the issue severity guide.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Supporting reference
-Use [the issue severity guide](references/issue-severity.md) to classify review findings consistently.
-
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
