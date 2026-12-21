@@ -1,47 +1,48 @@
 ---
 name: video-generator
-description: "Prepare and generate scene-level video clips from approved storyboards and shot specifications."
+description: "Prepare or generate video clips from approved storyboards and shot specifications."
 ---
 
 # Video Generator
 
 ## Purpose
-Prepare and generate scene-level video clips from approved storyboards and shot specifications.
+Prepare or generate video clips from approved storyboards and shot specifications.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when the user requests a video clip or a video-generation prompt. Do not claim a clip exists unless the host tool returns it.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Approved storyboard and shot IDs; Visual Bible; clip duration; aspect ratio and frame rate; start/end references; available video-generation tool and limits.
 
 ## Procedure
-Work one shot or tightly related shot group at a time. Confirm duration, aspect ratio, frame rate, start/end state, subject identity, action, environment, camera movement, lighting, style, and references. Write motion-focused instructions. Use supported image-to-video or reference controls. Inspect results and retry only failed clips.
+1. Confirm whether the deliverable is a prompt, generated clip, or both.
+2. Work at shot level unless the tool requires another unit.
+3. Specify subject identity, action, environment, camera movement, lighting, style, duration, and start/end state.
+4. Use references and continuity constraints from approved upstream material.
+5. Describe motion and temporal changes explicitly. Avoid contradictory actions or excessive simultaneous movement.
+6. Use only parameters supported by the available tool. Do not invent provider-specific settings.
+7. Inspect returned clips for identity, motion, continuity, and requested duration. Retry only when authorized and useful.
 
 ## Output
-Video shot package with shot ID, prompt, references, requested format, provider settings, output record, review result, and continuity notes.
+For prompt-only work, return the shot prompt and required settings. For generation, return actual clips or returned asset references with a short status. List unresolved failures only.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- The shot prompt structure is a planning aid, not a guarantee of model output. Never invent clip URLs, file paths, or generation status.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Supporting reference
-Use [the shot prompt structure](references/shot-prompt-structure.md) as a prompt-planning checklist, not a guarantee of model behavior.
-
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
