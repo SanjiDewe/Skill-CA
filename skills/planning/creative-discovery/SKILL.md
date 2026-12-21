@@ -33,6 +33,14 @@ Start with whatever the user has provided. Useful context may include:
 
 Do not require every field before starting. Do not ask the user to repeat information already available in the conversation or supplied materials.
 
+## Communication requirements
+
+- Follow the [Human-Centered Creative Collaboration standard](../../../docs/human-centered-creative-collaboration.md).
+- Use the user's language and familiar wording. Explain creative terms such as pacing, point of view, visual language, or content promise when they first become relevant.
+- Do not make the user feel tested. Questions should feel like a natural conversation and should help them think, not expose gaps in their knowledge.
+- When presenting options, describe the audience experience in everyday language before discussing production terminology.
+- Summarize decisions in words the user would naturally use, not only in production shorthand.
+
 ## Session principles
 
 1. **Understand before proposing.** First identify what the user is trying to achieve. Do not jump to a complete concept based on a single vague sentence.
@@ -161,6 +169,8 @@ Do not fill fields merely to make the brief look complete. Use "Not specified" o
 - Follow applicable privacy, copyright, consent, and safety requirements.
 
 ## Handoff to other skills
+
+Use [Creative Companion](../../collaboration/creative-companion/SKILL.md) when the user needs ongoing guidance beyond the discovery session.
 
 - Send the confirmed brief to **Content Planner** for structure, deliverables, and production planning.
 - Send approved tone and narrative choices to **Script Writer**.
