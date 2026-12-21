@@ -17,14 +17,16 @@ Approved brief and requirements; scripts and source ledger; storyboard and Visua
 ## Procedure
 1. Define the review scope and criteria from approved requirements.
 2. Inspect only materials actually supplied or accessible. Record unavailable items as Not reviewed.
-3. Check factual support, brief compliance, script/asset continuity, audio, subtitles, accessibility, rights, and technical specifications as relevant.
-4. For each issue, cite the affected claim, scene, shot, timecode, or file and describe observable evidence.
-5. Classify issues using the severity reference. Separate blocking defects from recommendations.
-6. Return a pass, fail, or needs-review status for each criterion.
-7. Recheck only the corrected items and preserve the review history.
+3. Check factual support, compliance with the user-confirmed creative brief, script/asset continuity, audio, subtitles, accessibility, rights, and technical specifications as relevant.
+4. Compare the delivered work with the user's stated intent, audience, message, tone, references, and exclusions. Identify mismatches with concrete evidence; do not score personal taste as an objective defect.
+5. If the brief is ambiguous or the user's expectations have changed, pause the verdict and ask one focused calibration question. Offer a small set of concrete alternatives only when they help the user explain the gap. Record the user's answer as feedback, not as retroactive approval.
+6. For each issue, cite the affected claim, scene, shot, timecode, or file and describe observable evidence.
+7. Classify issues using the severity reference. Separate blocking defects from recommendations.
+8. Return a pass, fail, or needs-review status for each criterion.
+9. Recheck only the corrected items and preserve the review history.
 
 ## Output
-Return a concise QC report: scope, overall status, blocking issues, other findings, affected IDs/timecodes, evidence, and required action. Do not report a pass for uninspected criteria.
+Return a concise QC report: scope, overall status, blocking issues, other findings, affected IDs/timecodes, evidence, and required action. Include user feedback and unresolved direction questions when a calibration discussion was needed. Do not report a pass for uninspected criteria.
 
 ## Execution rules
 - Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
