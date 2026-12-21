@@ -24,8 +24,16 @@ Approved brief; target audience; platform and format; duration; language and ton
 7. Remove repetition, filler, generic introductions, and lines that do not advance the message.
 8. Check that the final script matches the brief and requested length.
 
+## User collaboration
+
+- Follow the [Human-Centered Creative Collaboration standard](../../../docs/human-centered-creative-collaboration.md).
+- Write in the language and speaking style requested for the intended audience, not in internal production language.
+- When offering script alternatives, explain the difference in audience experience (for example, warmer, more urgent, more informative) in plain language.
+- If the brief leaves a meaningful creative choice open, ask one focused question or mark the choice as a proposal. Do not silently decide on the user's behalf.
+- When presenting a draft, make it easy for the user to give feedback by identifying the most meaningful choices without overwhelming them.
+
 ## Output
-Return the script in the requested format. Include scene/section labels and timing only when useful or requested. List unresolved factual gaps separately and briefly.
+Return the script in the requested format. Include scene/section labels and timing only when useful or requested. List unresolved factual gaps separately and briefly. If the user is collaborating on the draft, add a short plain-language note explaining the main creative choices and the most useful feedback to consider next; omit this note when the user asks for only the finished script.
 
 ## Execution rules
 - Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
