@@ -43,6 +43,15 @@ For a prompt request, return the prompt and essential settings. For a generation
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Keep prompts specific and economical. Do not add text, logos, or visual elements that the user did not request.
 
+## Acceptance criteria
+- The prompt or generated image follows the approved visual brief and requested output type.
+- Subject, action, composition, style, lighting, and required details are prioritized without contradictory instructions.
+- Only supported tool parameters and authorized references are used.
+- Generated output is described only when it is actually returned and inspected.
+
+## Self-check
+Compare the returned image with the requested subject, composition, identity/continuity constraints, and exclusions. Record visible deviations and actual asset identifiers. If only a prompt was prepared, label it as a prompt rather than a generated image.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
