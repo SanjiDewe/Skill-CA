@@ -168,6 +168,16 @@ Do not fill fields merely to make the brief look complete. Use "Not specified" o
 - Do not expand scope or create production deliverables unless requested.
 - Follow applicable privacy, copyright, consent, and safety requirements.
 
+## Acceptance criteria
+- Discovery resolves only the unknowns that materially affect the creative direction.
+- Questions adapt to the user's answers and do not repeat known information.
+- Options are meaningfully different, feasible, and connected to the user's stated goal.
+- Confirmed decisions, proposals, and open questions are separated in the handoff.
+- The session stops when a usable direction is clear; it does not force a fixed questionnaire.
+
+## Self-check
+Before asking another question, verify that the answer could change the creative direction or prevent meaningful rework. Before handoff, check that the synthesis preserves the user's words and decisions, labels proposals accurately, and does not turn missing production details into invented assumptions.
+
 ## Handoff to other skills
 
 Use [Creative Companion](../../collaboration/creative-companion/SKILL.md) when the user needs ongoing guidance beyond the discovery session.
