@@ -67,7 +67,7 @@ A skill does not grant access to external services, accounts, files, or paid mod
 - [Quality-Driven Completion](docs/quality-driven-completion.md)
 - [Compatibility](docs/compatibility.md)
 - [Quality Checklist](docs/quality-checklist.md)
-- [Real-Agent Evaluation Protocol](docs/real-agent-evaluation-protocol.md)
+- [Real-Agent Evaluation Protocol](docs/real-agent-evaluation-protocol.md)\n- [Real-Agent Test Record](docs/real-agent-test-record-template.md)
 - [Contributing](CONTRIBUTING.md)
 
 All repository documentation and skill instructions are maintained in English. User-facing language is determined by the user's request or current interaction. Contributions require maintainer review before merging.
