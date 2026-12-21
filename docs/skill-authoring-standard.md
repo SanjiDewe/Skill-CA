@@ -93,6 +93,21 @@ Pass only the approved artifact, relevant context, constraints, source reference
 
 Respect applicable law, platform rules, privacy, consent, copyright, and license terms. Use only assets the user supplied or is permitted to use. Do not expose secrets or request passwords or private keys. Escalate uncertain rights, identity, or safety issues instead of guessing.
 
+## Editorial quality
+
+Repository writing should read like careful technical documentation maintained by people who understand the work.
+
+- Prefer precise verbs, concrete nouns, and discipline-specific terminology over generic claims.
+- State each rule once in its authoritative location; link to it instead of repeating near-identical paragraphs across skills.
+- Vary structure according to the task. Do not force every skill into identical prose or add headings that contain no useful instruction.
+- Remove filler, inflated adjectives, canned introductions, repetitive summaries, and statements that merely announce good intentions.
+- Use examples that expose real decisions, constraints, and failure cases rather than idealized promotional demonstrations.
+- Keep terminology, status names, capitalization, and punctuation consistent across related files.
+- Do not invent citations, credentials, human review, test results, or provenance to make documentation appear more authoritative.
+- Review every changed paragraph for a concrete purpose: a decision rule, method, constraint, acceptance criterion, or useful explanation.
+
+Natural writing is a result of accuracy, specificity, restraint, and substantive editing—not cosmetic attempts to imitate a particular author.
+
 ## Maintenance and release
 
 Keep repository content in English. Remove obsolete instructions, duplicated rules, broken links, and unsupported claims. Keep examples and templates synchronized with their skills. Do not label a skill or release stable or production-ready until structural validation, relevant real-agent scenarios, and maintainer review have been completed. See [Compatibility and Format](compatibility.md), [Skill Quality Checklist](quality-checklist.md), and [Real-Agent Evaluation Protocol](real-agent-evaluation-protocol.md).
