@@ -1,31 +1,36 @@
 # Skill Quality Checklist
 
-Use this checklist before marking a skill stable.
+Use this checklist during the final review of a skill.
 
-## Package validity
-- [ ] Directory name is valid and matches frontmatter `name`.
-- [ ] `SKILL.md` exists and has valid YAML frontmatter.
-- [ ] Description clearly explains purpose and activation context.
-- [ ] Supporting files are linked from the main instructions.
+## Package
+- [ ] Directory name matches frontmatter `name`.
+- [ ] `SKILL.md` has valid YAML frontmatter.
+- [ ] Description states the task and activation context.
+- [ ] Required supporting files are linked.
 
-## Instruction quality
-- [ ] Scope is focused and non-overlapping.
-- [ ] Inputs and assumptions are explicit.
+## Instructions
+- [ ] Scope and activation boundaries are clear.
+- [ ] Required inputs and material unknowns are defined.
 - [ ] Procedure is ordered and actionable.
-- [ ] Outputs have a clear structure and example.
-- [ ] Quality criteria are observable.
-- [ ] Failure and missing-capability behavior is defined.
+- [ ] Output format and required fields are explicit.
+- [ ] Handoff and failure behavior are defined.
+- [ ] Examples match the instructions.
 
-## Portability and safety
-- [ ] No provider is assumed unless explicitly required.
-- [ ] Required host capabilities are identified.
-- [ ] No secrets or private data are embedded.
-- [ ] Human review is required for consequential actions.
-- [ ] Publishing and external side effects require explicit authorization.
-- [ ] Rights, attribution, and provenance are considered.
+## Reliability
+- [ ] No fabricated facts, sources, citations, tool results, or success claims.
+- [ ] Assumptions and uncertainty are identified.
+- [ ] Conflicting sources are handled explicitly.
+- [ ] Tool requirements and permission boundaries are clear.
+- [ ] Instructions do not assume unavailable provider capabilities.
 
-## Maintenance
-- [ ] Examples are realistic and current.
-- [ ] References are relevant and maintained.
-- [ ] Changes are documented.
-- [ ] Validation has been run.
+## Output and safety
+- [ ] Default output is concise and contains no unnecessary commentary.
+- [ ] User constraints and approved source material are preserved.
+- [ ] No secrets, private data, or unlicensed assets are included.
+- [ ] External actions require explicit authorization.
+- [ ] Rights, attribution, and provenance are addressed where relevant.
+
+## Final review
+- [ ] References and links are current.
+- [ ] Validation and applicable scenario checks have been completed.
+- [ ] The maintainer has reviewed and approved the skill before release.
