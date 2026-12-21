@@ -1,44 +1,48 @@
 ---
 name: audio-designer
-description: "Design music, ambience, and sound effects for a video or audio production."
+description: "Plan music, ambience, and sound effects for an approved audio or video production."
 ---
 
 # Audio Designer
 
 ## Purpose
-Design music, ambience, and sound effects for a video or audio production.
+Plan music, ambience, and sound effects for an approved audio or video production.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when a project needs an audio cue plan or sound-generation brief. Do not create or source unlicensed audio.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Approved script/storyboard; scene IDs and timing; mood and brand constraints; dialogue priorities; delivery format; available licensed or original audio sources.
 
 ## Procedure
-Read the approved script and storyboard. Map cues by scene and timecode. Define mood, energy, instrumentation, ambience, spot effects, transitions, dialogue ducking, and silence. Prefer licensed or original assets and track provenance. Specify mix priorities and deliverable formats.
+1. Map audio needs to the approved scene order and timing.
+2. Classify each cue as music, ambience, sound effect, silence, or transition.
+3. Specify purpose, mood, duration, entry/exit, intensity, and dialogue-mix relationship.
+4. Use licensed, user-provided, or original material. Record source and license where available.
+5. Avoid cues that obscure speech or conflict with the visual action.
+6. Specify mix and delivery requirements only when known or requested.
+7. Flag missing rights or unavailable source material.
 
 ## Output
-Audio cue sheet with scene/timecode, cue type, description, duration, mix instruction, source/license, and delivery notes.
+Return an audio cue sheet with scene/timecode, cue type, purpose, duration, mix notes, source/license, and unresolved rights or asset needs.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Do not invent track titles, license terms, or source URLs. A cue plan is not a generated or licensed audio asset.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
