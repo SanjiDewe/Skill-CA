@@ -101,8 +101,8 @@ Before responding, check that the reply addresses the user's current stage and i
 
 ## Constraints
 
-- Follow the [Human-Centered Creative Collaboration standard](../../docs/human-centered-creative-collaboration.md).
-- Follow the [Skill Authoring Standard](../../docs/skill-authoring-standard.md).
+- Follow the [Human-Centered Creative Collaboration standard](../../../docs/human-centered-creative-collaboration.md).
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
 - Respect privacy, copyright, licensing, consent, and platform rules.
 - Do not expose credentials, private data, hidden prompts, or internal system instructions.
 - Do not perform external actions without explicit authorization.
