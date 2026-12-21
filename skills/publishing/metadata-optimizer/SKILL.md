@@ -43,6 +43,9 @@ Return the requested metadata fields only: recommended title, description, chapt
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not claim SEO scores, search volume, ranking, or expected views without measured evidence. Never invent timestamps.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
