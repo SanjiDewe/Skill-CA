@@ -44,6 +44,9 @@ Return the script in the requested format. Include scene/section labels and timi
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not add generic AI-style openings, self-referential language, or unnecessary explanations. Use the script template when a reusable handoff is required.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
