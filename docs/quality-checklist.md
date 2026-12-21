@@ -13,6 +13,8 @@ Use this checklist during the final review of a skill.
 - [ ] Required inputs and material unknowns are defined.
 - [ ] Procedure is ordered and actionable.
 - [ ] Output format and required fields are explicit.
+- [ ] Task-specific acceptance criteria are observable.
+- [ ] The skill includes a self-check before handoff.
 - [ ] Handoff and failure behavior are defined.
 - [ ] Examples match the instructions.
 
@@ -22,6 +24,16 @@ Use this checklist during the final review of a skill.
 - [ ] Conflicting sources are handled explicitly.
 - [ ] Tool requirements and permission boundaries are clear.
 - [ ] Instructions do not assume unavailable provider capabilities.
+
+## Quality-driven completion
+- [ ] Criteria are derived from user-confirmed requirements and relevant domain standards.
+- [ ] Mandatory requirements are distinguished from optional polish.
+- [ ] Material defects are reported with evidence and a concrete correction.
+- [ ] Corrections are routed to the responsible specialist.
+- [ ] Revised work is rechecked, including relevant regression checks.
+- [ ] Uninspected criteria and unresolved dependencies are disclosed.
+- [ ] User approval is not inferred from a quality pass.
+- [ ] The skill does not claim to provide orchestration that requires a host runtime.
 
 ## Creative discovery sessions
 - [ ] The agent asks one main question per turn and adapts to the user's answers.
