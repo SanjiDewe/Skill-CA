@@ -42,6 +42,15 @@ Use this checklist during the final review of a skill.
 - [ ] Confirmed decisions are separated from proposals and open questions.
 - [ ] The session stops when the direction is clear; it does not force a fixed questionnaire.
 
+## Human-centered collaboration
+- [ ] User-facing language is clear, natural, and appropriate to the user's familiarity.
+- [ ] Necessary specialist terms are explained.
+- [ ] Questions are purposeful and do not repeat known information.
+- [ ] Suggestions are useful and clearly distinguished from user decisions.
+- [ ] Feedback explains the issue, its impact, and a practical improvement.
+- [ ] The user retains control over creative direction and pace.
+- [ ] Complex findings are translated into plain language without hiding uncertainty.
+
 ## Output and safety
 - [ ] Default output is concise and contains no unnecessary commentary.
 - [ ] User constraints and approved source material are preserved.
