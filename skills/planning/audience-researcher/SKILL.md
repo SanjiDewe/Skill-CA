@@ -43,6 +43,15 @@ Return: audience summary, supported segments, needs and barriers, evidence with 
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not claim a sample represents a population unless the source supports that conclusion. Treat personas as working hypotheses, not real individuals.
 
+## Acceptance criteria
+- Every segment and audience claim is traceable to supplied or accessible evidence.
+- Sample limits, geography, date, and research method are disclosed where available and material.
+- Findings distinguish evidence from interpretation and hypotheses.
+- Recommendations connect to specific audience needs or barriers.
+
+## Self-check
+Before handoff, verify that no demographic detail or persona trait was invented, each material finding has a source or is labeled as a hypothesis, and the recommendations follow from the evidence. Identify gaps that could change the content decision.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
