@@ -1,45 +1,46 @@
-# Contributing to Skill-CA
+# Contributing
 
-Skill-CA is a skills-only library. Contributions should improve the quality, portability, clarity, or usefulness of individual skills and supporting resources.
+Contributions are reviewed by the repository maintainer before they are accepted.
 
-## Before contributing
+## Before opening a pull request
 
-- Search the catalog to avoid duplicating an existing skill.
-- Read [the skill authoring standard](docs/skill-authoring-standard.md).
-- Keep each skill focused on one responsibility.
-- Do not add an agent runtime, deployment service, or application framework.
+- Check the existing catalog for duplicate or overlapping skills.
+- Read the [Skill Authoring Standard](docs/skill-authoring-standard.md).
+- Keep each skill limited to one responsibility.
+- Keep all repository documentation and skill instructions in English.
+- Do not add an agent runtime, hosted service, orchestration application, or deployment infrastructure.
 
-## Adding a skill
+## Skill changes
 
-1. Choose a concise lowercase kebab-case name.
-2. Create `skills/<category>/<skill-name>/SKILL.md`.
-3. Add valid YAML frontmatter with `name` and a specific `description`.
-4. Write actionable instructions with clear inputs, procedure, output expectations, constraints, and failure handling.
-5. Add references, examples, templates, scripts, or assets only when they materially help.
-6. Link supporting files from `SKILL.md`.
-7. Include realistic examples and validate the package.
+A new or revised skill must include:
 
-## Improving a skill
+- Valid Agent Skills frontmatter.
+- A precise purpose and activation description.
+- Required and optional inputs.
+- Ordered, actionable procedures.
+- A defined output and format.
+- Explicit constraints and failure handling.
+- Clear tool and permission requirements.
+- Necessary supporting files linked from `SKILL.md`.
 
-- Preserve compatibility where practical.
-- Explain behavior changes that affect existing users.
-- Replace vague requests such as "make it professional" with observable criteria.
-- Distinguish mandatory requirements from suggestions.
-- Never claim a tool or model capability that the host agent may not have.
-- Do not include credentials, private user data, or unlicensed assets.
+Avoid vague instructions, unsupported capability claims, fabricated examples, and unnecessary documentation. Keep outputs defined by the skill concise and task-focused.
+
+## Review and acceptance
+
+Opening a pull request does not mean a contribution is accepted.
+
+The repository maintainer reviews every contribution for scope, correctness, clarity, compatibility, licensing, and consistency with the Skill Authoring Standard. The maintainer may request changes, decline the contribution, or close the pull request.
+
+Only the repository maintainer can approve and merge contributions. Do not merge your own contribution unless you are the repository maintainer.
 
 ## Pull request checklist
 
-- [ ] Directory name matches frontmatter `name`.
-- [ ] Description clearly states purpose and activation context.
-- [ ] Instructions are focused, ordered, and actionable.
-- [ ] Inputs, outputs, constraints, and failure behavior are explicit.
-- [ ] Supporting files are linked and necessary.
-- [ ] Examples are realistic.
-- [ ] No secrets or unsupported claims are included.
-- [ ] Validation passes.
-- [ ] Documentation and changelog are updated when relevant.
-
-## Scope
-
-This repository accepts skills and resources directly supporting content creation. General-purpose runtimes, hosted services, orchestration applications, and deployment infrastructure belong in separate projects.
+- [ ] The change is within the repository scope.
+- [ ] The skill follows the Skill Authoring Standard.
+- [ ] All documentation is in English.
+- [ ] Instructions are specific and internally consistent.
+- [ ] Facts, examples, links, and capability claims are supportable.
+- [ ] Required supporting files are present and linked.
+- [ ] No secrets, private data, or unlicensed assets are included.
+- [ ] Relevant validation passes.
+- [ ] The maintainer has reviewed and approved the change.
