@@ -43,6 +43,9 @@ Before execution, return the preflight items requiring approval. After execution
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - A prepared package is not a published post. Never claim success without a successful tool response. Use the publishing preflight template.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
