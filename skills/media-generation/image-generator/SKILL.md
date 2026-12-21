@@ -43,6 +43,9 @@ For a prompt request, return the prompt and essential settings. For a generation
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Keep prompts specific and economical. Do not add text, logos, or visual elements that the user did not request.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
