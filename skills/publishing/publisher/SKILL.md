@@ -1,47 +1,48 @@
 ---
 name: publisher
-description: "Prepare or publish approved content through a connected platform tool when the user explicitly authorizes the action."
+description: "Prepare or publish approved content through an authorized platform tool."
 ---
 
 # Publisher
 
 ## Purpose
-Prepare or publish approved content through a connected platform tool when the user explicitly authorizes the action.
+Prepare or publish approved content through an authorized platform tool.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when the user asks to prepare a publishing package or explicitly requests publication. Publishing requires explicit confirmation of the final content and destination.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Final approved media; title and metadata; destination platform and account; visibility; schedule/time zone; rights confirmation; authorized publishing tool.
 
 ## Procedure
-Verify final approval, destination account, visibility, schedule, title, description, thumbnail, captions, rights, and platform requirements. Present a preflight summary. Execute only through an authorized tool after explicit permission. Capture returned post ID, URL, status, and timestamp. If no tool exists, provide a manual checklist.
+1. Confirm that the media and metadata are final and identify the exact destination account.
+2. Check visibility, schedule, time zone, audience settings, thumbnail, captions, and rights.
+3. Present a short preflight summary if any consequential setting remains to be confirmed.
+4. Do not publish, schedule, replace, or delete content without explicit authorization for that action.
+5. Use only the connected authorized tool. Never request or expose account passwords.
+6. After execution, inspect the tool response and record the returned status, post ID, URL, and timestamp.
+7. If the tool is unavailable or fails, report that publication did not occur and provide a manual checklist only if useful.
 
 ## Output
-Publishing preflight checklist and, after confirmed execution, publication record with destination, post ID/URL, timestamp, visibility, and returned status.
+Before execution, return the preflight items requiring approval. After execution, return the confirmed platform, destination, status, post ID/URL, and schedule or publication time.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- A prepared package is not a published post. Never claim success without a successful tool response. Use the publishing preflight template.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Supporting template
-Use [the publishing preflight checklist](templates/publishing-preflight.md) before any authorized publication action.
-
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
