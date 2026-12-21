@@ -1,18 +1,16 @@
-# Local secrets and environments
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local secrets
 .env
 .env.*
 !.env.example
-.venv/
-venv/
-node_modules/
+
+# OS/editor files
 .DS_Store
 Thumbs.db
-
-# Generated media and renders
-projects/*/05-production/
-projects/*/06-post-production/renders/
-projects/*/08-final-delivery/
-*.mp4
-*.mov
-*.wav
-*.mp3
+.vscode/
+.idea/
