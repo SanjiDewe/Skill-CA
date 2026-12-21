@@ -1,146 +1,74 @@
 # Skill-CA
 
-> **A curated library of production-grade AI skills for content creation, designed for open-source distribution.**
+A provider-neutral library of reusable skills for content production.
 
-Skill-CA provides modular skills that help AI agents plan, research, write, design, generate, edit, review, and prepare content for publication. It is a **skills-only project**: the repository distributes skill instructions and supporting resources, not an application runtime, hosted service, or deployment platform.
+Skill-CA follows the [Agent Skills](https://agentskills.io/) directory format. It contains skill instructions and optional supporting resources. It does not include an agent runtime, orchestration application, hosted service, or deployment infrastructure.
 
-[Skill catalog](#skill-catalog) · [Getting started](#getting-started) · [Contributing](CONTRIBUTING.md) · [Authoring standard](docs/skill-authoring-standard.md)
+## Scope
 
----
+The library covers planning, research, writing, visual development, media generation, post-production, quality review, and publishing preparation.
 
-## What is Skill-CA?
-
-Reliable content production requires more than one broad prompt. Each skill in Skill-CA has a focused responsibility, clear activation context, required inputs, an actionable procedure, output expectations, constraints, and quality checks.
-
-The repository follows the open [Agent Skills](https://agentskills.io/) directory format as its foundation. Individual skills may include optional references, examples, templates, scripts, and assets when they materially improve execution.
-
-### Scope
-
-| Included | Not included |
-| --- | --- |
-| Reusable Agent Skills | Agent runtime or orchestrator application |
-| Skill references, examples, and templates | Hosted API or SaaS product |
-| Optional helper scripts and assets | Deployment infrastructure |
-| Provider-agnostic instructions | Required dependency on one model or vendor |
-| Skill quality and compatibility guidance | Bundled video-generation engine |
-
-## Design principles
-
-- **Focused responsibility:** one skill solves one well-defined class of tasks.
-- **Portable by default:** avoid vendor-specific assumptions unless explicitly required.
-- **Explicit constraints:** state what the agent must preserve, avoid, and verify.
-- **Structured outputs:** provide reusable formats where consistency matters.
-- **Progressive disclosure:** keep `SKILL.md` actionable; move detail into references.
-- **Human control:** require review for consequential creative, factual, rights, or publishing decisions.
-- **Honest capability claims:** distinguish instructions from tools and model capabilities.
-
-## Getting started
-
-1. Browse the [skill catalog](#skill-catalog).
-2. Choose the skill relevant to your task.
-3. Read its `SKILL.md` and linked supporting files.
-4. Install or copy the skill using the method supported by your AI agent.
-5. Provide the required inputs and connect any tools the skill expects.
-
-A skill provides instructions; it does not automatically grant access to external services, paid models, local files, or publishing accounts. Those capabilities depend on the host agent and its configured tools.
+Each skill has one defined responsibility, explicit inputs, an ordered procedure, a defined output, and clear limits. Skills must not invent missing facts, sources, tool results, or completed actions. When required information is unavailable, they must state the gap or ask for clarification.
 
 ## Skill catalog
 
 ### Planning
-| Skill | Purpose |
-| --- | --- |
-| [Content Planner](skills/planning/content-planner/SKILL.md) | Turn a brief into a clear content plan and creative requirements. |
-| [Audience Researcher](skills/planning/audience-researcher/SKILL.md) | Define audience needs, context, and content implications. |
-| [Trend Researcher](skills/planning/trend-researcher/SKILL.md) | Identify timely topics and validate trend opportunities. |
+- [Content Planner](skills/planning/content-planner/SKILL.md)
+- [Audience Researcher](skills/planning/audience-researcher/SKILL.md)
+- [Trend Researcher](skills/planning/trend-researcher/SKILL.md)
 
 ### Research
-| Skill | Purpose |
-| --- | --- |
-| [Fact Checker](skills/research/fact-checker/SKILL.md) | Verify claims, assess sources, and document uncertainty. |
+- [Fact Checker](skills/research/fact-checker/SKILL.md)
 
 ### Writing
-| Skill | Purpose |
-| --- | --- |
-| [Script Writer](skills/writing/script-writer/SKILL.md) | Create structured scripts for long- and short-form content. |
+- [Script Writer](skills/writing/script-writer/SKILL.md)
 
 ### Visual development
-| Skill | Purpose |
-| --- | --- |
-| [Visual Director](skills/visual-development/visual-director/SKILL.md) | Define a consistent visual language and visual bible. |
-| [Storyboard Creator](skills/visual-development/storyboard-creator/SKILL.md) | Translate approved scripts into scene-by-scene storyboards. |
-| [Shot Planner](skills/visual-development/shot-planner/SKILL.md) | Specify shots, framing, movement, and timing. |
+- [Visual Director](skills/visual-development/visual-director/SKILL.md)
+- [Storyboard Creator](skills/visual-development/storyboard-creator/SKILL.md)
+- [Shot Planner](skills/visual-development/shot-planner/SKILL.md)
 
 ### Media generation
-| Skill | Purpose |
-| --- | --- |
-| [Image Generator](skills/media-generation/image-generator/SKILL.md) | Prepare controlled image-generation tasks. |
-| [Video Generator](skills/media-generation/video-generator/SKILL.md) | Prepare scene-level video-generation instructions. |
-| [Voice Generator](skills/media-generation/voice-generator/SKILL.md) | Produce consistent narration and dialogue audio. |
-| [Audio Designer](skills/media-generation/audio-designer/SKILL.md) | Design music, ambience, and sound effects. |
+- [Image Generator](skills/media-generation/image-generator/SKILL.md)
+- [Video Generator](skills/media-generation/video-generator/SKILL.md)
+- [Voice Generator](skills/media-generation/voice-generator/SKILL.md)
+- [Audio Designer](skills/media-generation/audio-designer/SKILL.md)
 
 ### Post-production
-| Skill | Purpose |
-| --- | --- |
-| [Video Editor](skills/post-production/video-editor/SKILL.md) | Assemble assets into a coherent edit and delivery master. |
+- [Video Editor](skills/post-production/video-editor/SKILL.md)
 
 ### Quality assurance
-| Skill | Purpose |
-| --- | --- |
-| [Quality Controller](skills/quality-assurance/quality-controller/SKILL.md) | Review factual, creative, continuity, rights, and technical quality. |
+- [Quality Controller](skills/quality-assurance/quality-controller/SKILL.md)
 
 ### Publishing
-| Skill | Purpose |
-| --- | --- |
-| [Thumbnail Designer](skills/publishing/thumbnail-designer/SKILL.md) | Develop platform-aware thumbnail concepts. |
-| [Metadata Optimizer](skills/publishing/metadata-optimizer/SKILL.md) | Prepare titles, descriptions, captions, and metadata. |
-| [Publisher](skills/publishing/publisher/SKILL.md) | Prepare or execute approved publishing tasks when tools are available. |
+- [Thumbnail Designer](skills/publishing/thumbnail-designer/SKILL.md)
+- [Metadata Optimizer](skills/publishing/metadata-optimizer/SKILL.md)
+- [Publisher](skills/publishing/publisher/SKILL.md)
 
-## Repository structure
+## Use
 
-```text
-Skill-CA/
-├── skills/                 # Self-contained, installable skill packages
-│   ├── planning/
-│   ├── research/
-│   ├── writing/
-│   ├── visual-development/
-│   ├── media-generation/
-│   ├── post-production/
-│   ├── quality-assurance/
-│   └── publishing/
-├── docs/                   # Standards, compatibility, and contributor guidance
-├── examples/               # Worked examples and composition recipes
-├── scripts/                # Optional repository validation utilities
-├── CONTRIBUTING.md
-├── CODE_OF_CONDUCT.md
-├── SECURITY.md
-└── CHANGELOG.md
-```
+1. Select the skill that matches the task.
+2. Read its `SKILL.md` and any required supporting files.
+3. Install the skill using the method supported by your agent.
+4. Provide the required inputs and configure any tools it needs.
 
-A skill directory must contain `SKILL.md`. Supporting directories such as `references/`, `examples/`, `templates/`, `scripts/`, and `assets/` are optional and should be included only when useful.
+A skill does not grant access to external services, accounts, files, or paid models. Those capabilities must be available through the host agent.
 
-## Compatibility and provider neutrality
+## Standards
 
-The canonical format is Agent Skills: a skill directory with a `SKILL.md` containing YAML frontmatter with `name` and `description`. Optional resources extend the package without changing its core identity.
+- [Skill Authoring Standard](docs/skill-authoring-standard.md)
+- [Compatibility](docs/compatibility.md)
+- [Quality Checklist](docs/quality-checklist.md)
+- [Contributing](CONTRIBUTING.md)
 
-Skills are provider-agnostic where practical. A skill may describe web research, image generation, video generation, audio synthesis, or publishing, but the host agent must have the corresponding tool or integration.
+All repository documentation and skill instructions are maintained in English. Contributions require review and approval by the repository maintainer before merging.
 
-See [Compatibility and format](docs/compatibility.md).
+## Status
 
-## Quality and safety
-
-Before a skill is considered stable, it should have valid frontmatter, a precise activation description, clear procedures and outputs, relevant examples, documented limitations, and no hard-coded secrets or unsupported capability claims.
-
-See the [authoring standard](docs/skill-authoring-standard.md) and [quality checklist](docs/quality-checklist.md).
-
-## Project status
-
-Skill-CA is under active development. A skill's presence in the catalog does not by itself mean it is production-ready. Each skill should state its maturity and validation status as it progresses.
-
-## Contributing
-
-Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) before adding or changing a skill.
+The library is under development. Inclusion in the catalog is not a claim that a skill has been fully validated or is production-ready.
 
 ## License
 
-A repository-wide open-source license has not yet been selected. Until a license is added, do not assume the contents are available for unrestricted reuse. See the maintainers before redistributing or incorporating these materials.
+Copyright 2026 Sanji Dewe.
+
+Licensed under the Apache License, Version 2.0. See [LICENSE](LICENSE) and [NOTICE](NOTICE).
