@@ -79,6 +79,19 @@ For work that passes through multiple skills, pass a concise record containing:
 
 Use only statuses supported by the actual work. "Ready for user review" does not mean "User approved."
 
+## User experience and communication
+
+Quality includes how the user is guided through the work, not only the quality of the final artifact.
+
+- Explain progress, findings, trade-offs, and required decisions in plain language appropriate to the user.
+- Do not expose raw severity codes, internal routing labels, or specialist jargon without explaining what they mean in practical terms.
+- When requesting a decision, explain why it matters and what changes under each meaningful option.
+- When giving criticism, identify the specific issue, why it affects the user's goal, and a practical way to improve it.
+- Preserve the user's creative ownership. A technically stronger alternative is still a proposal if it changes an approved direction.
+- Do not force the user through every production stage when their request needs only one stage.
+
+Follow [Human-Centered Creative Collaboration](human-centered-creative-collaboration.md) for the full communication standard.
+
 ## Runtime boundary
 
 Skill-CA is a skills library, not an orchestration runtime. These instructions describe the behavior an agent host should coordinate. A host that cannot invoke skills, preserve handoff context, inspect deliverables, or run revision cycles cannot claim that the full quality-driven workflow was completed.
