@@ -40,5 +40,8 @@ A versioned master script with sections/scenes, narration/dialogue, timing estim
 ## Failure handling
 Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
 
+## Supporting template
+Use [the master script template](templates/script-template.md) when a consistent script hand-off is needed.
+
 ## Related skills
 Use related skills only when needed; preserve artifact IDs and versions across hand-offs.

@@ -40,5 +40,8 @@ Video shot package with shot ID, prompt, references, requested format, provider 
 ## Failure handling
 Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
 
+## Supporting reference
+Use [the shot prompt structure](references/shot-prompt-structure.md) as a prompt-planning checklist, not a guarantee of model behavior.
+
 ## Related skills
 Use related skills only when needed; preserve artifact IDs and versions across hand-offs.

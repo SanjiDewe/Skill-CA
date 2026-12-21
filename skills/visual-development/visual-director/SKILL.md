@@ -40,5 +40,8 @@ A Visual Bible with style statement, palette, lighting, camera rules, character/
 ## Failure handling
 Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
 
+## Supporting template
+Use [the Visual Bible template](templates/visual-bible-template.md) to record approved visual rules and references.
+
 ## Related skills
 Use related skills only when needed; preserve artifact IDs and versions across hand-offs.

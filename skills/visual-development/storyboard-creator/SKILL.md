@@ -40,5 +40,8 @@ A storyboard with unique scene IDs, time ranges, visual description, shot intent
 ## Failure handling
 Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
 
+## Supporting template
+Use [the storyboard template](templates/storyboard-template.md) to structure scene-level plans.
+
 ## Related skills
 Use related skills only when needed; preserve artifact IDs and versions across hand-offs.

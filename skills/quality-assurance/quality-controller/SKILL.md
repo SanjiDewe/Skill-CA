@@ -40,5 +40,8 @@ QC report with scope, checklist, pass/fail/needs-review results, severity, affec
 ## Failure handling
 Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
 
+## Supporting reference
+Use [the issue severity guide](references/issue-severity.md) to classify review findings consistently.
+
 ## Related skills
 Use related skills only when needed; preserve artifact IDs and versions across hand-offs.

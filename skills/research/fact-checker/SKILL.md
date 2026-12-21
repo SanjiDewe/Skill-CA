@@ -40,5 +40,8 @@ A claim ledger with claim ID, exact claim, status, evidence, source title/URL/da
 ## Failure handling
 Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
 
+## Supporting template
+Use [the claim ledger CSV](templates/claim-ledger.csv) to track claim-level evidence and corrections.
+
 ## Related skills
 Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
