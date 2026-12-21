@@ -43,6 +43,9 @@ Return a short ranked list with topic, evidence and dates, audience fit, saturat
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Never invent search volume, growth rates, engagement figures, or trend rankings. Do not call a topic “viral” without supporting metrics.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
