@@ -43,6 +43,15 @@ Return the requested concept or concepts with layout, focal point, exact thumbna
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not invent platform specifications, endorsements, results, or visual evidence. Avoid clutter and unnecessary rationale.
 
+## Acceptance criteria
+- The thumbnail communicates one accurate promise supported by the final content.
+- Focal point, hierarchy, contrast, text, and crop-safe placement are specified clearly.
+- Platform dimensions and technical constraints are supplied or verified, never guessed.
+- Concepts are meaningfully distinct when alternatives are requested.
+
+## Self-check
+Check legibility at small size, verify that visual emphasis does not misrepresent the content, confirm every depicted claim or subject is supported, and label unknown platform specifications.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
