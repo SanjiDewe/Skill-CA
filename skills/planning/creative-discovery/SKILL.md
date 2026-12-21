@@ -172,6 +172,7 @@ Do not fill fields merely to make the brief look complete. Use "Not specified" o
 
 If the user cannot decide, narrow the choice, explain the trade-off, and offer a low-risk starting proposal clearly marked as provisional. If the user rejects all options, ask what feels wrong and revise the options. If the session lacks essential context, ask one focused question. If the user wants to stop, summarize what is known and leave the remaining decisions open.
 
-## Supporting template
+## Supporting resources
 
-Use [the creative brief template](templates/creative-brief-template.md) for a confirmed handoff.
+- Use [the creative brief template](templates/creative-brief-template.md) for a confirmed handoff.
+- Read [the discovery session example](examples/creative-discovery-session.md) for a sample conversation. Adapt it to the user's answers; do not repeat it as a fixed script.
