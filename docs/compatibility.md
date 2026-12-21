@@ -1,32 +1,33 @@
 # Compatibility and Format
 
-## Canonical format
+## Canonical package format
 
-Skill-CA uses the Agent Skills directory format:
+Skill-CA uses the Agent Skills directory format. Each skill is a directory containing a required `SKILL.md` with YAML frontmatter for `name` and `description`. Optional references, examples, templates, scripts, and assets live alongside it.
 
-- Each skill is a directory containing a required `SKILL.md`.
-- `SKILL.md` starts with YAML frontmatter containing `name` and `description`.
-- Optional references, examples, templates, scripts, and assets are stored inside the skill directory.
+The [Agent Skills specification](https://agentskills.io/) is the format authority. Skill-CA does not add provider-specific frontmatter or runtime configuration to its portable core.
 
-See the [Agent Skills specification](https://agentskills.io/) for the format definition.
+## Portability principles
 
-## Compatibility policy
+- Write direct, provider-neutral instructions.
+- Do not rely on undocumented agent behavior, hidden runtime features, or implicit tool access.
+- Keep provider-specific setup in optional documentation, separate from the portable skill.
+- Identify required capabilities and explain how to proceed when a host does not expose them.
+- Distinguish instructions for preparing an artifact from actual generation, editing, or external execution.
+- Do not assume that equivalent models or hosts interpret instructions identically.
 
-The Agent Skills format is the source of truth. Do not add provider-specific frontmatter or runtime configuration to the portable core unless the format explicitly supports it.
+## Host responsibilities
 
-A host agent may support only part of a package. Each skill must identify required tools and optional resources, and explain what to do when they are unavailable. A skill must not claim that it can access a service, file, account, model, or external system by itself.
+The host agent determines how skills are discovered, loaded, invoked, and combined. For a workflow to operate as intended, the host must preserve the relevant instructions, provide required tools, enforce permissions, and retain or pass the necessary context.
 
-## Instruction portability
+Skill-CA describes specialist behavior and handoff expectations; it does not include an orchestration engine. A host that cannot invoke multiple skills or preserve context may still use an individual skill, but must not claim that the full multi-stage workflow ran.
 
-- Use direct, provider-neutral instructions.
-- Avoid references to undocumented agent behavior or hidden runtime features.
-- Keep provider-specific setup in optional references.
-- Do not rely on a tool unless the host agent exposes it.
-- Distinguish a prompt, plan, or specification from an executed operation or generated asset.
-- Do not assume that one agent's interpretation guarantees identical behavior in another.
+## Compatibility evidence
 
-## Required host behavior
+Use three distinct labels in project notes:
+- **Format checked** — package structure and local references passed repository validation.
+- **Scenario tested** — named scenarios were run on a named host/model revision, with results recorded.
+- **Workflow tested** — a multi-skill sequence and its handoffs were exercised end to end on that host.
 
-For a skill to work as intended, the host agent must preserve the skill instructions, provide any required tools, and respect its permission boundaries. If the host cannot meet a requirement, the agent must state the limitation rather than simulate the missing capability.
+Do not describe a host as supported or tested based only on availability or successful file loading. Record host, model, date, package revision, tool access, scenario version, observed limitations, and evaluation evidence.
 
-Compatibility claims must be based on actual checks. Listing a platform as a possible host does not mean the skill has been tested there.
+See [Real-Agent Evaluation Protocol](real-agent-evaluation-protocol.md) for the scenario suite and reporting requirements.
