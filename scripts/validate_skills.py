@@ -16,7 +16,7 @@ REQUIRED_SECTIONS = {
     "purpose": ("purpose",),
     "activation": ("when to use", "activation"),
     "inputs": ("required inputs", "inputs"),
-    "procedure": ("procedure",),
+    "procedure": ("procedure", "session flow"),
     "output": ("output",),
     "acceptance criteria": ("acceptance criteria",),
     "self-check": ("self-check", "self check"),
