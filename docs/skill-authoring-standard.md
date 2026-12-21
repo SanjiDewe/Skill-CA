@@ -42,11 +42,29 @@ Each skill must define:
 3. **Inputs** — required information, optional information, and accepted source formats.
 4. **Procedure** — ordered actions with decision rules.
 5. **Output** — exact deliverable, required fields, and formatting.
-6. **Constraints** — boundaries, permissions, rights, and prohibited actions.
-7. **Failure handling** — what to do when information, tools, or permissions are missing.
-8. **Handoff** — dependencies and information another skill needs.
+6. **Acceptance criteria** — observable conditions that make this skill's output fit for handoff.
+7. **Self-check** — checks the skill performs before handing off its work.
+8. **Constraints** — boundaries, permissions, rights, and prohibited actions.
+9. **Failure handling** — what to do when information, tools, or permissions are missing.
+10. **Handoff** — dependencies and information another skill needs.
 
 Use task-specific headings where they improve clarity. Do not leave any of these behaviors undefined.
+
+## Quality-driven completion
+
+Every skill must define quality in terms of its own deliverable. Do not use vague instructions such as "make it excellent" or apply one generic checklist to every task.
+
+- Derive acceptance criteria from the user's confirmed requirements, applicable project specifications, and relevant domain standards.
+- Make criteria observable and proportionate to the deliverable.
+- Separate mandatory requirements from optional polish.
+- Check the output against the criteria before handoff.
+- Identify defects, unsupported assumptions, missing dependencies, and unreviewed elements explicitly.
+- When a material defect is found, revise the affected work or hand it back to the responsible specialist with evidence and a concrete correction.
+- After revision, recheck the corrected work and any connected elements that may have regressed.
+- Do not change approved user intent to improve an agent's preferred version.
+- Do not claim that a task is complete when a blocking issue, required permission, or essential capability remains unresolved.
+
+Follow [Quality-Driven Completion](quality-driven-completion.md) for review status, issue severity, revision cycles, user approval, and cross-skill handoffs.
 
 ## Evidence and uncertainty
 
@@ -60,7 +78,7 @@ The agent must not invent facts, sources, citations, tool results, files, settin
 - If sources conflict, report the conflict and identify the sources. Do not silently choose one.
 - Never fabricate a URL, reference, quote, metric, timestamp, asset, or publication result.
 - Do not imply that a tool was used when it was not.
-- Do not claim that an operation succeeded unless the tool or user confirms success.
+- Do not claim that an operation succeeded unless the tool or user confirms it.
 
 When required information is missing, continue only if the gap does not change correctness. Otherwise ask one direct question. Do not fill the gap with an invented assumption.
 
