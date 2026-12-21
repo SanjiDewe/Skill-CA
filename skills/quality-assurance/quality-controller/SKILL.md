@@ -30,6 +30,15 @@ Approved brief and requirements; current deliverable and version; scripts and so
 9. **Re-review revisions.** Inspect every corrected issue and run relevant checks on connected elements that may have regressed. Preserve previous findings and record whether each issue is resolved, unresolved, or not rechecked.
 10. **Close or escalate.** Mark work Ready for user review only when all applicable Critical, Blocking, and Major issues are resolved or explicitly accepted by the user, and uninspected criteria are disclosed. Escalate issues that depend on missing inputs, unavailable tools, external permissions, or a user decision.
 
+## User-facing review
+
+- Follow the [Human-Centered Creative Collaboration standard](../../../docs/human-centered-creative-collaboration.md).
+- Translate review findings into plain language. Explain what is wrong, where it appears, and how it affects the user's goal.
+- Avoid presenting internal severity labels without a short explanation of their practical meaning.
+- Separate required fixes from optional creative suggestions.
+- When several improvements are possible, recommend the most useful next change and explain why; do not overwhelm the user with an unprioritized list.
+- Acknowledge what is working only when the observation is specific and useful. Do not soften important defects with empty praise.
+
 ## Issue severity
 
 - **Critical** — a serious safety, privacy, rights, or factual-integrity problem. Stop the affected work.
@@ -41,7 +50,7 @@ Severity must be justified by evidence and impact.
 
 ## Output
 
-Return a concise QC report containing:
+Return a concise QC report in two layers: first, a plain-language summary for the user explaining whether the work is on track and what matters next; second, the detailed review record for specialists. The report must contain:
 
 - Project, deliverable, version, and review scope.
 - Brief or requirement reference used.
