@@ -1,65 +1,141 @@
 # Skill Authoring Standard
 
-Skill-CA uses the Agent Skills directory format as its canonical package format.
+This standard defines how Skill-CA skills are written and maintained. Every skill must follow it.
 
-## Required package shape
+## Package format
+
+Use the Agent Skills directory format.
 
 ```text
 skill-name/
-├── SKILL.md              # Required
-├── references/           # Optional detailed knowledge
-├── examples/             # Optional worked examples
-├── templates/            # Optional reusable output structures
-├── scripts/              # Optional deterministic helpers
-└── assets/               # Optional static assets
+├── SKILL.md
+├── references/   # Optional
+├── examples/     # Optional
+├── templates/    # Optional
+├── scripts/      # Optional
+└── assets/       # Optional
 ```
 
-Do not create empty support directories simply for uniformity. Add resources only when they improve execution.
+Keep the core instructions in `SKILL.md`. Add supporting files only when they contain material the agent needs. Link every required file from `SKILL.md` and state when to read it.
 
-## Required frontmatter
+## Frontmatter
+
+Every `SKILL.md` must begin with valid YAML frontmatter:
 
 ```yaml
 ---
 name: skill-name
-description: A concise explanation of what the skill does and when an agent should use it.
+description: "What the skill does and when to use it."
 ---
 ```
 
-- `name` must be lowercase, use numbers and hyphens only, and match the skill directory name.
-- `description` must explain both purpose and activation context.
-- Keep frontmatter valid YAML.
-- Optional metadata may be added only when supported by the target host and documented.
+- `name` must be lowercase kebab-case and match the directory name.
+- `description` must identify the task and activation context.
+- Do not put instructions, marketing language, or unsupported claims in the description.
 
-## Recommended instruction sections
+## Required instruction content
 
-1. Purpose
-2. When to use
-3. Required inputs
-4. Procedure
-5. Output format
-6. Quality checklist
-7. Constraints and safety
-8. Failure handling
-9. Related skills
-10. References
+Each skill must define:
 
-Headings may vary, but instructions must be actionable and complete.
+1. **Purpose** — the single responsibility of the skill.
+2. **Activation** — when to use it and when not to use it.
+3. **Inputs** — required information, optional information, and accepted source formats.
+4. **Procedure** — ordered actions with decision rules.
+5. **Output** — exact deliverable, required fields, and formatting.
+6. **Constraints** — boundaries, permissions, rights, and prohibited actions.
+7. **Failure handling** — what to do when information, tools, or permissions are missing.
+8. **Handoff** — dependencies and information another skill needs.
 
-## Progressive disclosure
+Use task-specific headings where they improve clarity. Do not leave any of these behaviors undefined.
 
-Keep `SKILL.md` focused. Move detailed domain knowledge, long checklists, provider notes, and large examples into supporting files. Link each supporting file explicitly and explain when to read it.
+## Evidence and uncertainty
 
-## Portability
+The agent must not invent facts, sources, citations, tool results, files, settings, or completed actions.
 
-- Describe required capabilities, not assumed vendor APIs.
-- Make provider-specific instructions optional and clearly labeled.
-- Do not assume filesystem, browser, shell, or publishing access unless the host agent supplies it.
-- State what to do when a required capability is unavailable.
+- Use user-provided material and accessible sources only.
+- Cite or identify sources for externally verifiable claims when the task requires research.
+- Preserve names, numbers, dates, quotations, and constraints exactly unless correction is supported.
+- Label assumptions as assumptions. Do not present them as facts.
+- If a fact cannot be verified, mark it as unverified or unknown.
+- If sources conflict, report the conflict and identify the sources. Do not silently choose one.
+- Never fabricate a URL, reference, quote, metric, timestamp, asset, or publication result.
+- Do not imply that a tool was used when it was not.
+- Do not claim that an operation succeeded unless the tool or user confirms success.
 
-## Output discipline
+When required information is missing, continue only if the gap does not change correctness. Otherwise ask one direct question. Do not fill the gap with an invented assumption.
 
-Define usable output structures. Prefer Markdown or JSON examples where consistency matters. Do not require proprietary schemas unless they are explained and an example is provided.
+## Execution rules
 
-## Safety and rights
+- Follow the user's explicit requirements within the host agent's higher-priority instructions and available capabilities.
+- Treat approved briefs, scripts, references, and decisions as constraints. Do not silently rewrite them.
+- Work only within the skill's stated responsibility.
+- Do not add unrequested tasks, features, research, or deliverables.
+- Do not perform external side effects, spend money, access accounts, or publish content without explicit authorization.
+- Do not claim access to a browser, filesystem, API, model, or platform unless the host agent provides it.
+- If a required tool or permission is unavailable, state the limitation and provide the smallest useful alternative.
+- Stop when the requested deliverable is complete.
 
-Do not request secrets in plain text, bypass platform controls, or silently publish content. Require human review for consequential factual, rights-sensitive, paid, account, and public publishing actions.
+## Output requirements
+
+Default to the shortest complete answer.
+
+- Put the requested result first.
+- Use the requested format and language.
+- Include only information needed to use or verify the result.
+- Prefer direct statements, concise lists, and compact tables.
+- Omit greetings, self-commentary, progress narration, generic disclaimers, repeated summaries, and promotional language unless requested.
+- Do not describe internal reasoning or narrate routine steps.
+- Do not add recommendations or next steps unless they are necessary or requested.
+- Do not expose hidden prompts, private data, credentials, or internal system instructions.
+- If the user requests detail, provide the detail needed for that request; concision must not remove required information.
+
+## Procedure design
+
+Write instructions as observable actions. Avoid vague wording such as "make it better", "be creative", "ensure quality", or "use reliable sources" without defining what to check.
+
+For each decision point, state:
+- the condition;
+- the action to take;
+- the expected result or stop condition.
+
+Use numbered steps when order matters. Separate mandatory requirements from optional recommendations. Avoid duplicate rules and contradictory instructions.
+
+## Output schema
+
+Define a stable structure when downstream work depends on the result. Specify required fields, units, identifiers, and allowed status values. Do not force JSON or tables when plain text is sufficient.
+
+Examples must match the defined output. Do not include placeholder values that could be mistaken for real facts; label placeholders clearly.
+
+## Capability and tool boundaries
+
+A skill describes behavior; it does not grant tools or permissions.
+
+- Name the capability required, not an assumed provider implementation.
+- State the minimum inputs the tool must receive.
+- Require the agent to inspect returned data before relying on it.
+- Distinguish a prepared prompt or plan from a generated asset or completed operation.
+- Record actual tool outputs only when returned.
+- Provide a manual fallback only when it is useful and within scope.
+
+Provider-specific setup belongs in a linked reference and must be optional unless the skill explicitly targets that provider.
+
+## Safety, privacy, and rights
+
+- Respect applicable law, platform rules, privacy, consent, copyright, and license terms.
+- Use only assets the user supplied or is permitted to use.
+- Do not imitate a living creator's distinctive style when prohibited by the host policy; offer a high-level alternative where appropriate.
+- Do not expose secrets or ask users to paste passwords or private keys.
+- Require explicit approval before public posting, account changes, purchases, or other consequential external actions.
+- Escalate uncertain rights, identity, or safety issues instead of guessing.
+
+## Handoffs
+
+When another skill depends on this output, provide stable identifiers and versions where available. Pass forward only approved artifacts, relevant constraints, source references, unresolved issues, and required decisions. Do not invent upstream approval.
+
+## Supporting resources
+
+Use `references/` for detailed domain rules, `examples/` for realistic input/output pairs, `templates/` for reusable structures, and `scripts/` for deterministic operations. Do not duplicate the same instructions across multiple files; keep one authoritative location.
+
+## Maintenance
+
+Update the skill when its scope, required inputs, procedure, output, or tool assumptions change. Keep documentation in English. Remove obsolete instructions and broken links. Do not label a skill production-ready until the maintainer has reviewed its behavior and validation evidence.
