@@ -6,13 +6,14 @@ Skill-CA follows the [Agent Skills](https://agentskills.io/) directory format. I
 
 ## Scope
 
-The library covers planning, research, writing, visual development, media generation, post-production, quality review, and publishing preparation.
+The library covers creative discovery, planning, research, writing, visual development, media generation, post-production, quality review, and publishing preparation. Creative Discovery helps users clarify what they want before production begins.
 
 Each skill has one defined responsibility, explicit inputs, an ordered procedure, a defined output, and clear limits. Skills must not invent missing facts, sources, tool results, or completed actions. When required information is unavailable, they must state the gap or ask for clarification.
 
 ## Skill catalog
 
 ### Planning
+- [Creative Discovery](skills/planning/creative-discovery/SKILL.md) — iterative creative Q&A to clarify intent and explore directions.
 - [Content Planner](skills/planning/content-planner/SKILL.md)
 - [Audience Researcher](skills/planning/audience-researcher/SKILL.md)
 - [Trend Researcher](skills/planning/trend-researcher/SKILL.md)
