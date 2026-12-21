@@ -43,6 +43,9 @@ Return a claim ledger with claim, status, evidence, source title/link/date, conf
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - A source mentioning a topic does not automatically support the claim. Never fabricate citations, quotations, page numbers, or source details. Use the linked claim-ledger template when a file is needed.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
