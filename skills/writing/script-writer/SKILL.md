@@ -42,7 +42,7 @@ Return the script in the requested format. Include scene/section labels and timi
 - Respect privacy, copyright, licensing, consent, and platform rules.
 - Do not expose credentials or private data.
 - Do not add unrequested commentary, generic introductions, or progress narration.
-- Do not add generic AI-style openings, self-referential language, or unnecessary explanations. Use the script template when a reusable handoff is required.
+- Avoid generic openings, self-references, and filler. Use the script template when a reusable handoff is required.
 
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
