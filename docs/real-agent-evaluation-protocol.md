@@ -104,4 +104,4 @@ For each host and scenario, record:
 - Strengths, regressions, and host-specific limitations.
 - Overall result: **Pass**, **Conditional**, or **Fail**.
 
-A repository structure check is not a real-agent behavior test. Do not label Skill-CA production-ready until the target hosts have completed the relevant scenarios and a maintainer has reviewed the evidence.
+Use the [Real-Agent Test Record template](real-agent-test-record-template.md) to preserve comparable evidence across hosts and scenarios.\n\nA repository structure check is not a real-agent behavior test. Do not label Skill-CA production-ready until the target hosts have completed the relevant scenarios and a maintainer has reviewed the evidence.
