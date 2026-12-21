@@ -43,6 +43,9 @@ Return the audio or a concise production sheet with segment IDs, script version,
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not infer a person's identity from a voice. Do not claim that audio was generated when only a prompt was prepared.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
