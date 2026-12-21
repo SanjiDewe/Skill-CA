@@ -6,13 +6,16 @@ Skill-CA follows the [Agent Skills](https://agentskills.io/) directory format. I
 
 ## Scope
 
-The library covers creative discovery, planning, research, writing, visual development, media generation, post-production, quality review, and publishing preparation. Creative Discovery helps users clarify what they want before production begins.
+The library covers creative collaboration, discovery, planning, research, writing, visual development, media generation, post-production, quality review, and publishing preparation. Creative Companion supports users throughout the process; Creative Discovery helps turn an early idea into a confirmed direction.
 
-The project follows a quality-driven completion standard: specialist skills define task-specific acceptance criteria, check their own work, and pass deliverables through evidence-based review and targeted revision when needed. The user's confirmed direction remains authoritative throughout the process.
+The project combines human-centered creative collaboration with quality-driven completion. Skills should guide users in clear, natural language, offer useful inspiration, explain trade-offs, and preserve the user's creative ownership. Specialist skills define task-specific acceptance criteria, check their own work, and use evidence-based review and targeted revision when needed.
 
 Each skill has one defined responsibility, explicit inputs, an ordered procedure, a defined output, and clear limits. Skills must not invent missing facts, sources, tool results, or completed actions. When required information is unavailable, they must state the gap or ask for clarification.
 
 ## Skill catalog
+
+### Collaboration
+- [Creative Companion](skills/collaboration/creative-companion/SKILL.md) — ongoing, plain-language guidance throughout the creative process.
 
 ### Planning
 - [Creative Discovery](skills/planning/creative-discovery/SKILL.md) — iterative creative Q&A to clarify intent and explore directions.
@@ -59,6 +62,7 @@ A skill does not grant access to external services, accounts, files, or paid mod
 
 ## Standards
 
+- [Human-Centered Creative Collaboration](docs/human-centered-creative-collaboration.md)
 - [Skill Authoring Standard](docs/skill-authoring-standard.md)
 - [Quality-Driven Completion](docs/quality-driven-completion.md)
 - [Compatibility](docs/compatibility.md)
