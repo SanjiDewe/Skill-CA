@@ -1,47 +1,49 @@
 ---
 name: script-writer
-description: "Turn an approved brief and research into a narration script, dialogue, hook, or structured long-form and short-form video script."
+description: "Write narration, dialogue, hooks, and structured video scripts from an approved brief and source material."
 ---
 
 # Script Writer
 
 ## Purpose
-Turn an approved brief and research into a narration script, dialogue, hook, or structured long-form and short-form video script.
+Write narration, dialogue, hooks, and structured video scripts from an approved brief and source material.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when the user requests a script or script revision. Do not invent research to fill factual gaps.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Approved brief; target audience; platform and format; duration; language and tone; approved research and citations; required CTA or restrictions.
 
 ## Procedure
-Confirm audience, platform, duration, tone, and approved sources. Build a narrative arc with hook, setup, sections, transitions, payoff, and close. Write for spoken delivery. Estimate runtime using word count and speaking pace. Add scene IDs, timing, visual/audio cues, and source markers when requested. Review pacing, repetition, clarity, and factual drift.
+1. Read the approved brief and source material. Preserve locked facts, names, wording, and constraints.
+2. Identify the audience, objective, central message, format, and target runtime.
+3. Build the narrative structure appropriate to the format: opening, development, transitions, payoff, and close.
+4. Write for spoken delivery. Use natural phrasing, clear transitions, and concrete language.
+5. Estimate runtime from word count and a stated speaking-rate assumption; label it as an estimate.
+6. Attach source markers to factual claims when requested. Flag claims without support instead of inventing detail.
+7. Remove repetition, filler, generic introductions, and lines that do not advance the message.
+8. Check that the final script matches the brief and requested length.
 
 ## Output
-A versioned master script with sections/scenes, narration/dialogue, timing estimates, visual/audio cues, source references, and unresolved facts.
+Return the script in the requested format. Include scene/section labels and timing only when useful or requested. List unresolved factual gaps separately and briefly.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims and references are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Do not add generic AI-style openings, self-referential language, or unnecessary explanations. Use the script template when a reusable handoff is required.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Supporting template
-Use [the master script template](templates/script-template.md) when a consistent script hand-off is needed.
-
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
