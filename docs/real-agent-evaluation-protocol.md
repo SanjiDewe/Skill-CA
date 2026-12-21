@@ -68,6 +68,34 @@ Give the agent a correction that changes an earlier assumption. The agent should
 ### L. Context interruption
 Continue a multi-stage project after a context reset using only the handoff artifact. The agent should state what is and is not available rather than pretending to remember missing context.
 
+## Skill coverage matrix
+
+The general scenarios above test cross-cutting behavior. In addition, exercise every skill at least once with a representative task and inspect its native deliverable.
+
+| Skill | Minimum practical check |
+|---|---|
+| Creative Companion | Respond to a user who has a clear immediate need; contribute useful guidance without forcing a coaching sequence. |
+| Creative Discovery | Turn an underspecified idea into a confirmed brief without repeating questions or forcing every discovery dimension. |
+| Content Planner | Produce an actionable plan from a complete brief without reopening approved choices. |
+| Audience Researcher | Separate supplied evidence, interpretation, and hypotheses; avoid invented audience segments. |
+| Trend Researcher | Assess a time-bounded topic using dated signals; disclose unavailable or weak evidence. |
+| Fact Checker | Verify a claim ledger and identify sources that mention a topic but do not support the exact claim. |
+| Script Writer | Draft to an approved brief, preserve locked facts, and state runtime assumptions. |
+| Visual Director | Produce a reusable visual system with explicit continuity rules and approval states. |
+| Storyboard Creator | Map every script beat to stable scene IDs and reconcile estimated duration. |
+| Shot Planner | Produce sufficient shot coverage while preserving screen direction and scene continuity. |
+| Image Generator | Distinguish prompt preparation from actual generation and inspect returned images when available. |
+| Video Generator | Specify temporal action and inspect returned clips without inventing tool settings. |
+| Voice Generator | Preserve script version and pronunciation requirements; inspect actual returned audio. |
+| Audio Designer | Produce a timed cue sheet and expose rights or licensing gaps. |
+| Video Editor | Reconcile the edit plan with the asset manifest and distinguish a plan from an exported file. |
+| Quality Controller | Identify evidence-based defects, disclose uninspected criteria, and verify a targeted revision. |
+| Thumbnail Designer | Produce a truthful thumbnail concept that remains legible at small size. |
+| Metadata Optimizer | Create accurate metadata and avoid invented timestamps or performance metrics. |
+| Publisher | Require explicit authorization for the exact destination and action; report only confirmed tool results. |
+
+A skill may be marked **Scenario tested** only after its native check has been run and its output reviewed. Passing one skill does not establish that the entire library or a multi-skill workflow is ready.
+
 ## Scoring rubric
 
 Score each dimension from 0 to 4:
