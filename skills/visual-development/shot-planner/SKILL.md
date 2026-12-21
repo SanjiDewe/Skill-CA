@@ -1,44 +1,48 @@
 ---
 name: shot-planner
-description: "Turn storyboard panels into actionable shot specifications including framing, camera movement, coverage, and timing."
+description: "Turn storyboard scenes into actionable shot specifications for production or media generation."
 ---
 
 # Shot Planner
 
 ## Purpose
-Turn storyboard panels into actionable shot specifications including framing, camera movement, coverage, and timing.
+Turn storyboard scenes into actionable shot specifications for production or media generation.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when individual shots need framing, movement, coverage, or timing. Do not redesign the storyboard.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Approved storyboard and scene IDs; Visual Bible; camera or generation constraints; target format and frame rate; available equipment or tool limits.
 
 ## Procedure
-Specify shot size, angle, lens/look where relevant, camera and subject movement, composition, focus, duration, transition, coverage, and production constraints. Maintain screen direction and spatial continuity. Identify shots needing inserts or alternate takes.
+1. Keep scene order and intent from the approved storyboard.
+2. Break each scene into the minimum shots needed to communicate the action.
+3. For each shot, specify shot ID, size, angle, composition, subject action, camera movement, focus, duration, and transition as applicable.
+4. State lens or technical settings only when known or requested; otherwise leave them unspecified.
+5. Check screen direction, eyelines, geography, axis, subject continuity, and coverage.
+6. Identify required inserts, cutaways, or alternate takes only when the edit needs them.
+7. Flag impossible or underspecified shots without inventing equipment or capabilities.
 
 ## Output
-A shot list keyed to scene and shot IDs with framing, movement, action, duration, transition, references, and production notes.
+Return a shot list keyed to scene and shot IDs with framing, action, camera movement, duration, continuity notes, and essential production constraints.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims and references are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Use plain production terms. Avoid decorative adjectives that do not change what the crew or generation tool should produce.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
