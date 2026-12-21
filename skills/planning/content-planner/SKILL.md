@@ -17,10 +17,12 @@ User objective or idea; audience; platform; format and duration; language; const
 ## Procedure
 1. Extract the requested outcome and explicit constraints.
 2. Record known values. Mark missing values as unknown; do not infer audience, platform, budget, dates, or goals.
-3. Ask one concise question only if a missing value changes the plan materially. Otherwise proceed and label the gap.
-4. Define the audience, content promise, key message, format, structure, deliverables, and success criteria from supplied information.
-5. Separate required decisions from optional recommendations. Check feasibility and dependencies.
-6. Return the plan without adding production assets or research the user did not request.
+3. Assess whether the user has a clear creative direction. If the idea is exploratory, key preferences are unclear, or several directions could lead to substantially different work, use [Creative Discovery](../creative-discovery/SKILL.md) before planning. Do not force discovery when the brief is clear or the user wants direct execution.
+4. During discovery, ask one useful question at a time. Offer a small number of distinct options only when they help the user express a preference. Treat suggestions as provisional until the user confirms them.
+5. Use the confirmed creative brief as the source of approved direction. Keep tentative choices and unresolved questions separate.
+6. Define the audience, content promise, key message, format, structure, deliverables, and success criteria from supplied information.
+7. Separate required decisions from optional recommendations. Check feasibility and dependencies.
+8. Return the plan without adding production assets or research the user did not request.
 
 ## Output
 Return a concise content brief with: objective, audience, platform/format, content promise, key message, structure, deliverables, constraints, open questions, and success criteria. Carry forward the creative brief's approval status and references. Use “Not specified” for material missing inputs.
