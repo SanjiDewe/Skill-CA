@@ -1,0 +1,5 @@
+quality:
+  fail_on_missing_required_asset: true
+  fail_on_unverified_claim: true
+  require_rights_metadata: true
+  require_technical_validation: true

@@ -1,0 +1,52 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Content Brief",
+  "type": "object",
+  "required": [
+    "project_id",
+    "title",
+    "platform",
+    "format",
+    "language",
+    "target_duration_seconds",
+    "audience",
+    "objective"
+  ],
+  "properties": {
+    "project_id": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string"
+    },
+    "platform": {
+      "type": "string"
+    },
+    "format": {
+      "type": "string"
+    },
+    "language": {
+      "type": "string"
+    },
+    "target_duration_seconds": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "audience": {
+      "type": "string"
+    },
+    "objective": {
+      "type": "string"
+    },
+    "creative_direction": {
+      "type": "object"
+    },
+    "constraints": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}
