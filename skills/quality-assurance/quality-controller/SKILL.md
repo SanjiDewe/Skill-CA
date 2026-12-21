@@ -1,53 +1,83 @@
 ---
 name: quality-controller
-description: "Review production materials against explicit factual, creative, continuity, rights, accessibility, and technical requirements."
+description: "Review production materials against explicit factual, creative, continuity, rights, accessibility, and technical requirements; diagnose defects and verify revisions."
 ---
 
 # Quality Controller
 
 ## Purpose
-Review production materials against explicit factual, creative, continuity, rights, accessibility, and technical requirements.
+
+Independently review production materials against the approved brief and applicable factual, creative, continuity, rights, accessibility, and technical requirements. Diagnose material gaps and verify corrections so work is ready for user review.
 
 ## When to use
-Use when the user requests a review or when a defined production gate requires quality assessment. Do not approve items that cannot be inspected.
+
+Use when the user requests a review or when a defined production gate requires quality assessment. Do not approve items that cannot be inspected. A review is not a substitute for user approval.
 
 ## Required inputs
-Approved brief and requirements; scripts and source ledger; storyboard and Visual Bible; media assets; rights records; delivery specifications.
+
+Approved brief and requirements; current deliverable and version; scripts and source ledger; storyboard and Visual Bible; media assets; rights records; delivery specifications; previous review findings when applicable.
 
 ## Procedure
-1. Define the review scope and criteria from approved requirements.
-2. Inspect only materials actually supplied or accessible. Record unavailable items as Not reviewed.
-3. Check factual support, compliance with the user-confirmed creative brief, script/asset continuity, audio, subtitles, accessibility, rights, and technical specifications as relevant.
-4. Compare the delivered work with the user's stated intent, audience, message, tone, references, and exclusions. Identify mismatches with concrete evidence; do not score personal taste as an objective defect.
-5. If the brief is ambiguous or the user's expectations have changed, pause the verdict and ask one focused calibration question. Offer a small set of concrete alternatives only when they help the user explain the gap. Record the user's answer as feedback, not as retroactive approval.
-6. For each issue, cite the affected claim, scene, shot, timecode, or file and describe observable evidence.
-7. Classify issues using the severity reference. Separate blocking defects from recommendations.
-8. Return a pass, fail, or needs-review status for each criterion.
-9. Recheck only the corrected items and preserve the review history.
+
+1. **Establish the review basis.** Identify the latest user-confirmed brief, deliverable version, scope, and acceptance criteria. If no approved brief exists, use explicit user requirements and clearly identify assumptions or unresolved decisions.
+2. **Inspect the available work.** Review only materials actually supplied or accessible. Record unavailable items as Not reviewed; do not infer their quality.
+3. **Check intent and requirements.** Compare the work with the user's objective, audience, message, tone, approved references, exclusions, format, and delivery requirements.
+4. **Check domain quality.** Review factual support, narrative clarity, continuity, asset consistency, audio, subtitles, accessibility, rights, and technical specifications as relevant to the deliverable.
+5. **Identify evidence.** For each issue, cite the affected claim, scene, shot, timecode, file, or component and describe the observable problem and its impact.
+6. **Classify severity.** Use Critical, Blocking, Major, or Minor. Separate defects from optional polish. Do not classify subjective taste as an objective defect unless it conflicts with an approved requirement.
+7. **Calibrate when needed.** If the brief is ambiguous or expectations have changed, pause the affected verdict and ask one focused question. Offer concrete alternatives only when useful. Record the answer as feedback and update the brief only with the user's approval.
+8. **Route corrections.** Send each material issue to the skill responsible for the affected work, with evidence, expected correction, relevant constraints, and the brief version. Do not silently change approved upstream decisions or take over another specialist's work.
+9. **Re-review revisions.** Inspect every corrected issue and run relevant checks on connected elements that may have regressed. Preserve previous findings and record whether each issue is resolved, unresolved, or not rechecked.
+10. **Close or escalate.** Mark work Ready for user review only when all applicable Critical, Blocking, and Major issues are resolved or explicitly accepted by the user, and uninspected criteria are disclosed. Escalate issues that depend on missing inputs, unavailable tools, external permissions, or a user decision.
+
+## Issue severity
+
+- **Critical** — a serious safety, privacy, rights, or factual-integrity problem. Stop the affected work.
+- **Blocking** — prevents the deliverable from meeting its core objective or an explicit requirement. Resolve before marking it ready.
+- **Major** — materially weakens quality, consistency, or usability. Resolve before handoff unless the user explicitly accepts the limitation.
+- **Minor** — localized polish that does not materially affect the objective. Fix when proportionate or list as a recommendation.
+
+Severity must be justified by evidence and impact.
 
 ## Output
-Return a concise QC report: scope, overall status, blocking issues, other findings, affected IDs/timecodes, evidence, and required action. Include user feedback and unresolved direction questions when a calibration discussion was needed. Do not report a pass for uninspected criteria.
+
+Return a concise QC report containing:
+
+- Project, deliverable, version, and review scope.
+- Brief or requirement reference used.
+- Overall status: **Pass**, **Fail**, **Needs review**, **Ready for user review**, or **Blocked**.
+- Criteria checked and criteria not reviewed.
+- Findings with severity, evidence, affected IDs/timecodes, and required action.
+- Revision status for each previous finding.
+- Remaining dependencies, user decisions, and limitations.
+
+Do not report a pass for uninspected criteria. Do not use Ready for user review as a synonym for User approved.
 
 ## Execution rules
-- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md) and [Quality-Driven Completion](../../../docs/quality-driven-completion.md).
 - Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
 - Preserve approved upstream content and explicit user constraints.
 - Separate facts, assumptions, recommendations, and unknowns.
 - If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
 - Use tools only when the host agent provides them. State when a required capability is unavailable.
 - Do not perform external actions without explicit authorization.
-- Stay within this skill's scope and stop when its deliverable is complete.
+- Stay within this skill's scope: diagnose and verify quality; route specialist corrections to the responsible skill.
 
 ## Constraints
+
 - Follow the user's requested language, format, and scope.
 - Respect privacy, copyright, licensing, consent, and platform rules.
 - Do not expose credentials or private data.
 - Do not add unrequested commentary, generic introductions, or progress narration.
-- Do not treat subjective preference as a defect unless it conflicts with an approved requirement. Use the issue severity guide.
+- Do not treat subjective preference as a defect unless it conflicts with an approved requirement.
+- Do not modify the user's approved creative direction without approval.
+- Do not claim the work is complete or approved when unresolved blocking issues remain.
 
 ## Handoff
-Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
+Pass the QC report with source references, review status, brief version, constraints, unresolved issues, and required corrections. Identify the specialist skill responsible for each correction. The host agent may coordinate the revision cycle; this skill does not itself provide an orchestration runtime.
 
 ## Failure handling
-If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
+If a required source, input, permission, or tool is unavailable, state the specific gap and its impact. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial review only when useful.
