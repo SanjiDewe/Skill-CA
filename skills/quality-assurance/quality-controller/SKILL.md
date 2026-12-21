@@ -43,6 +43,9 @@ Return a concise QC report: scope, overall status, blocking issues, other findin
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not treat subjective preference as a defect unless it conflicts with an approved requirement. Use the issue severity guide.
 
+## Handoff
+Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
+
 ## Failure handling
 If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
