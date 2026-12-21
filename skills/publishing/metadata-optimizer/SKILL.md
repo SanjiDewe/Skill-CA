@@ -43,6 +43,15 @@ Return the requested metadata fields only: recommended title, description, chapt
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Do not claim SEO scores, search volume, ranking, or expected views without measured evidence. Never invent timestamps.
 
+## Acceptance criteria
+- Titles, descriptions, chapters, tags, captions, and CTAs accurately reflect the final content.
+- Chapters use verified timestamps and platform limits are based on current documentation or supplied requirements.
+- Metadata is readable and relevant without keyword stuffing or misleading claims.
+- Performance metrics and ranking promises are omitted unless measured evidence is available.
+
+## Self-check
+Compare each metadata field with the final content, verify timestamps and character limits where required, remove unsupported claims and duplicate tags, and identify any platform rule that could not be checked.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
