@@ -52,6 +52,16 @@ Return the script in the requested format. Include scene/section labels and timi
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - Avoid generic openings, self-references, and filler. Use the script template when a reusable handoff is required.
 
+## Acceptance criteria
+- The script fulfills the approved brief, audience, format, tone, and required runtime range.
+- Spoken language is natural and transitions make the narrative easy to follow.
+- Every factual claim is supported by approved research or clearly flagged for verification.
+- Runtime is labeled as an estimate and states the speaking-rate assumption.
+- No approved fact, quote, name, or constraint is silently altered.
+
+## Self-check
+Read the script aloud or simulate a spoken pass; remove redundant beats, awkward phrasing, unsupported claims, and sections that do not serve the central message. Check runtime assumptions and verify that all requested sections and CTAs are present.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
