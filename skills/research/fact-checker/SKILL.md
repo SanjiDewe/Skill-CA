@@ -1,47 +1,48 @@
 ---
 name: fact-checker
-description: "Verify factual claims in scripts, outlines, captions, and research documents against reliable sources."
+description: "Verify factual claims in scripts, outlines, captions, and research documents against accessible sources."
 ---
 
 # Fact Checker
 
 ## Purpose
-Verify factual claims in scripts, outlines, captions, and research documents against reliable sources.
+Verify factual claims in scripts, outlines, captions, and research documents against accessible sources.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when factual claims need verification. Do not rewrite creative opinion as fact or treat unsupported claims as verified.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+The exact text or list of claims; context and intended publication date; supplied sources; access to search or source documents.
 
 ## Procedure
-Extract claims and classify each as supported, partly supported, disputed, outdated, opinion, or unsupported. Prefer primary sources, then reputable secondary sources. Check date, context, units, names, and quotations. Record evidence, confidence, and precise corrections.
+1. Extract each independently verifiable claim and preserve its original wording.
+2. Classify each claim as Supported, Partly supported, Disputed, Outdated, Opinion, or Unverified.
+3. Prefer primary sources. Use reputable secondary sources when primary evidence is unavailable.
+4. Check the source's date, author, context, definitions, units, geography, and whether it directly supports the claim.
+5. Use a second independent source for material or disputed claims when practical.
+6. Record contradictory evidence and uncertainty. Do not resolve conflicts by guessing.
+7. Provide the smallest accurate correction while preserving the author's intended meaning.
 
 ## Output
-A claim ledger with claim ID, exact claim, status, evidence, source title/URL/date, confidence, recommended correction, and unresolved uncertainty.
+Return a claim ledger with claim, status, evidence, source title/link/date, confidence, and correction. Include only claims that need checking; do not add unrelated commentary.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims and references are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- A source mentioning a topic does not automatically support the claim. Never fabricate citations, quotations, page numbers, or source details. Use the linked claim-ledger template when a file is needed.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Supporting template
-Use [the claim ledger CSV](templates/claim-ledger.csv) to track claim-level evidence and corrections.
-
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
