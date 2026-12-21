@@ -24,8 +24,16 @@ User objective or idea; audience; platform; format and duration; language; const
 7. Separate required decisions from optional recommendations. Check feasibility and dependencies.
 8. Return the plan without adding production assets or research the user did not request.
 
+## User guidance
+
+- Follow the [Human-Centered Creative Collaboration standard](../../../docs/human-centered-creative-collaboration.md).
+- Explain the plan as a practical path the user can understand, not as an unexplained production framework.
+- Briefly explain why major structural choices support the user's goal.
+- Separate decisions the user has made from recommendations that still need their approval.
+- If the plan introduces unfamiliar terms, explain them in plain language.
+
 ## Output
-Return a concise content brief with: objective, audience, platform/format, content promise, key message, structure, deliverables, constraints, open questions, and success criteria. Carry forward the creative brief's approval status and references. Use “Not specified” for material missing inputs.
+Return a concise content plan with: objective, audience, platform/format, content promise, key message, structure, deliverables, constraints, open questions, and success criteria. Present a short plain-language overview first, then the production details needed to use the plan. Briefly explain any important recommendation and its trade-off. Carry forward the creative brief's approval status and references. Use “Not specified” for material missing inputs.
 
 ## Execution rules
 - Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
