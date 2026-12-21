@@ -2,27 +2,31 @@
 
 ## Canonical format
 
-Skill-CA follows the open Agent Skills directory convention:
-- A skill is a directory.
-- Each skill contains a required `SKILL.md`.
-- The file begins with YAML frontmatter containing `name` and `description`.
-- Optional references, examples, templates, scripts, and assets live alongside the skill.
+Skill-CA uses the Agent Skills directory format:
 
-See [Agent Skills](https://agentskills.io/) for the format specification and ecosystem guidance.
+- Each skill is a directory containing a required `SKILL.md`.
+- `SKILL.md` starts with YAML frontmatter containing `name` and `description`.
+- Optional references, examples, templates, scripts, and assets are stored inside the skill directory.
 
-## Hybrid distribution
+See the [Agent Skills specification](https://agentskills.io/) for the format definition.
 
-The portable core is the skill package. Supporting resources are optional extensions:
-- `references/`: detailed knowledge loaded when needed.
-- `examples/`: realistic worked examples.
-- `templates/`: reusable output skeletons.
-- `scripts/`: deterministic helper utilities.
-- `assets/`: static files used by the skill.
+## Compatibility policy
 
-A host agent may support only part of this layout. The `SKILL.md` must explain optional dependencies and provide a useful fallback where possible.
+The Agent Skills format is the source of truth. Do not add provider-specific frontmatter or runtime configuration to the portable core unless the format explicitly supports it.
 
-## Provider neutrality
+A host agent may support only part of a package. Each skill must identify required tools and optional resources, and explain what to do when they are unavailable. A skill must not claim that it can access a service, file, account, model, or external system by itself.
 
-A skill may request a capability such as web search or video generation, but cannot create that capability by itself. The host agent must provide an appropriate tool, connector, API, or user-supplied material.
+## Instruction portability
 
-Provider-specific notes should live in references and must not make core instructions unusable with other providers.
+- Use direct, provider-neutral instructions.
+- Avoid references to undocumented agent behavior or hidden runtime features.
+- Keep provider-specific setup in optional references.
+- Do not rely on a tool unless the host agent exposes it.
+- Distinguish a prompt, plan, or specification from an executed operation or generated asset.
+- Do not assume that one agent's interpretation guarantees identical behavior in another.
+
+## Required host behavior
+
+For a skill to work as intended, the host agent must preserve the skill instructions, provide any required tools, and respect its permission boundaries. If the host cannot meet a requirement, the agent must state the limitation rather than simulate the missing capability.
+
+Compatibility claims must be based on actual checks. Listing a platform as a possible host does not mean the skill has been tested there.
