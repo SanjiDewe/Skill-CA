@@ -43,6 +43,15 @@ Before execution, return the preflight items requiring approval. After execution
 - Do not add unrequested commentary, generic introductions, or progress narration.
 - A prepared package is not a published post. Never claim success without a successful tool response. Use the publishing preflight template.
 
+## Acceptance criteria
+- The destination account, content, visibility, schedule, time zone, and rights status are verified before publication.
+- Explicit authorization covers the exact consequential action and destination.
+- The agent uses only an available authorized publishing capability.
+- Publication status and identifiers are reported only from the returned tool result.
+
+## Self-check
+Before execution, re-read the final preflight and verify the user's authorization is explicit and current. After execution, inspect the tool response for the actual status and identifiers. If the tool fails or returns an ambiguous result, report that publication is unconfirmed.
+
 ## Handoff
 Pass the defined output with its source references, approval state, constraints, and unresolved issues. Do not imply that a downstream decision or approval has been made.
 
