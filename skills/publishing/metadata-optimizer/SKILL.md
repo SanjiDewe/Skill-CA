@@ -1,44 +1,48 @@
 ---
 name: metadata-optimizer
-description: "Prepare accurate platform metadata including titles, descriptions, chapters, captions, tags, hashtags, and calls to action."
+description: "Prepare accurate titles, descriptions, chapters, captions, tags, and calls to action for a content platform."
 ---
 
 # Metadata Optimizer
 
 ## Purpose
-Prepare accurate platform metadata including titles, descriptions, chapters, captions, tags, hashtags, and calls to action.
+Prepare accurate titles, descriptions, chapters, captions, tags, and calls to action for a content platform.
 
 ## When to use
-Activate when the request matches the description and required context is available.
+Use when the user requests publishing metadata or search-oriented packaging. Do not fabricate performance data or keyword metrics.
 
 ## Required inputs
-- User goal and relevant constraints.
-- Approved upstream material when this task depends on earlier decisions.
-- Platform, audience, format, and language when relevant.
-- Access to required tools or source material; state limitations if unavailable.
+Final content or script; platform; audience; language and region; verified timestamps; brand terms; platform limits if supplied or accessible.
 
 ## Procedure
-Use the final script and content brief. Identify the audience promise and search intent. Draft clear titles and descriptions. Add chapters from actual timestamps, relevant keywords, captions/hashtags, and a truthful CTA. Avoid keyword stuffing and unsupported claims.
+1. Identify the content's actual subject, audience, and value proposition.
+2. Draft clear titles that accurately represent the content. Avoid misleading hooks.
+3. Write a description using only verified details and a direct CTA when appropriate.
+4. Create chapters only from supplied or verified timestamps.
+5. Select relevant tags and hashtags without repetition or keyword stuffing.
+6. Check character limits and platform rules only against current documentation or supplied requirements.
+7. Mark any unknown metadata rather than guessing.
 
 ## Output
-Metadata package with title options, recommended title, description, chapters, tags/hashtags, CTA, language, and character-count notes.
+Return the requested metadata fields only: recommended title, description, chapters, tags/hashtags, captions, and CTA. Include alternatives only when requested.
 
-## Quality checklist
-- The result addresses the requested task and audience.
-- Inputs, assumptions, and unresolved issues are explicit.
-- Outputs are specific enough for another agent or human to use.
-- Claims, references, and asset provenance are not fabricated.
-- Approved upstream decisions are preserved.
+## Execution rules
+- Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
+- Use supplied information and accessible sources only. Never invent facts, citations, files, tool results, settings, or completed actions.
+- Preserve approved upstream content and explicit user constraints.
+- Separate facts, assumptions, recommendations, and unknowns.
+- If missing information affects correctness, ask one direct question. Otherwise mark it as unknown and continue.
+- Use tools only when the host agent provides them. State when a required capability is unavailable.
+- Do not perform external actions without explicit authorization.
+- Stay within this skill's scope and stop when its deliverable is complete.
 
-## Constraints and safety
-- Follow the user's brief and applicable platform rules.
-- Respect copyright, licensing, privacy, and attribution.
-- Do not expose credentials or request passwords.
-- Do not perform external side effects without explicit authorization.
-- If a required capability is unavailable, explain the limitation and provide a supported fallback.
+## Constraints
+- Follow the user's requested language, format, and scope.
+- Respect privacy, copyright, licensing, consent, and platform rules.
+- Do not expose credentials or private data.
+- Do not add unrequested commentary, generic introductions, or progress narration.
+- Do not claim SEO scores, search volume, ranking, or expected views without measured evidence. Never invent timestamps.
 
 ## Failure handling
-Ask only for missing details that materially affect correctness. Preserve completed work when a tool fails. Never invent a successful result.
+If a required source, input, permission, or tool is unavailable, state the specific gap. Do not simulate missing access or claim that work was completed. Preserve completed work and return any valid partial result only when it is useful.
 
-## Related skills
-Use related skills only when needed; preserve artifact IDs and versions across hand-offs.
