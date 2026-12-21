@@ -4,5 +4,7 @@
 
 - Added the Apache License 2.0 and copyright attribution to Sanji Dewe.
 - Rewrote the skill authoring standard to define evidence, uncertainty, tool boundaries, and concise output requirements.
-- Updated all 17 skills with task-specific procedures and explicit failure handling.
+- Updated the existing skills with task-specific procedures and explicit failure handling.
+- Added Creative Discovery for adaptive user interviews, creative exploration, and confirmed briefs.
+- Connected discovery to content planning, visual direction, and creative quality review.
 - Clarified compatibility and maintainer review requirements.
