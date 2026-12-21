@@ -23,7 +23,7 @@ User objective or idea; audience; platform; format and duration; language; const
 6. Return the plan without adding production assets or research the user did not request.
 
 ## Output
-Return a concise content brief with: objective, audience, platform/format, content promise, key message, structure, deliverables, constraints, open questions, and success criteria. Use “Not specified” for material missing inputs.
+Return a concise content brief with: objective, audience, platform/format, content promise, key message, structure, deliverables, constraints, open questions, and success criteria. Carry forward the creative brief's approval status and references. Use “Not specified” for material missing inputs.
 
 ## Execution rules
 - Follow the [Skill Authoring Standard](../../../docs/skill-authoring-standard.md).
